@@ -1,0 +1,4040 @@
+{
+  "format": "gdleen_tables_v1",
+  "summary": {
+    "party_and_enemies": {
+      "count": 112,
+      "stride": 16,
+      "text_len": 8,
+      "range": "0x488CF-0x48FCF"
+    },
+    "items_and_gear": {
+      "count": 150,
+      "stride": 16,
+      "text_len": 8,
+      "range": "0x49B6F-0x4A4CF"
+    },
+    "spells_and_ailments": {
+      "count": 57,
+      "stride": 16,
+      "text_len": 8,
+      "range": "0x4A4DF-0x4A86F"
+    },
+    "locations": {
+      "count": 119,
+      "range": "0x4BF4B-0x4C538"
+    },
+    "field_messages": {
+      "count": 69,
+      "range": "0x531D0-0x536B7"
+    }
+  },
+  "party_and_enemies": [
+    {
+      "index": 0,
+      "dakuten_offset": "0x488CF",
+      "text_offset": "0x488D7",
+      "max_len": 8,
+      "jp_dakuten": "        ",
+      "jp": "リュウ     ",
+      "en": "Ryu"
+    },
+    {
+      "index": 1,
+      "dakuten_offset": "0x488DF",
+      "text_offset": "0x488E7",
+      "max_len": 8,
+      "jp_dakuten": "        ",
+      "jp": "ドラン     ",
+      "en": "Doran"
+    },
+    {
+      "index": 2,
+      "dakuten_offset": "0x488EF",
+      "text_offset": "0x488F7",
+      "max_len": 8,
+      "jp_dakuten": "        ",
+      "jp": "アレイ     ",
+      "en": "Alei"
+    },
+    {
+      "index": 3,
+      "dakuten_offset": "0x488FF",
+      "text_offset": "0x48907",
+      "max_len": 8,
+      "jp_dakuten": "        ",
+      "jp": "ファナ     ",
+      "en": "Fana"
+    },
+    {
+      "index": 4,
+      "dakuten_offset": "0x4890F",
+      "text_offset": "0x48917",
+      "max_len": 8,
+      "jp_dakuten": "        ",
+      "jp": "ルーナ     ",
+      "en": "Luna"
+    },
+    {
+      "index": 5,
+      "dakuten_offset": "0x4891F",
+      "text_offset": "0x48927",
+      "max_len": 8,
+      "jp_dakuten": "        ",
+      "jp": "レミタ     ",
+      "en": "Remita"
+    },
+    {
+      "index": 6,
+      "dakuten_offset": "0x4892F",
+      "text_offset": "0x48937",
+      "max_len": 8,
+      "jp_dakuten": "        ",
+      "jp": "ルード     ",
+      "en": "Lude"
+    },
+    {
+      "index": 7,
+      "dakuten_offset": "0x4893F",
+      "text_offset": "0x48947",
+      "max_len": 8,
+      "jp_dakuten": "        ",
+      "jp": "タオ・ホー   ",
+      "en": "Tao Ho"
+    },
+    {
+      "index": 8,
+      "dakuten_offset": "0x4894F",
+      "text_offset": "0x48957",
+      "max_len": 8,
+      "jp_dakuten": "        ",
+      "jp": "        ",
+      "en": ""
+    },
+    {
+      "index": 9,
+      "dakuten_offset": "0x4895F",
+      "text_offset": "0x48967",
+      "max_len": 8,
+      "jp_dakuten": "゛゛      ",
+      "jp": "ハウァリスへい ",
+      "en": "Bav.Sold"
+    },
+    {
+      "index": 10,
+      "dakuten_offset": "0x4896F",
+      "text_offset": "0x48977",
+      "max_len": 8,
+      "jp_dakuten": "        ",
+      "jp": "とっこうたい  ",
+      "en": "ShockTrp"
+    },
+    {
+      "index": 11,
+      "dakuten_offset": "0x4897F",
+      "text_offset": "0x48987",
+      "max_len": 8,
+      "jp_dakuten": "゛       ",
+      "jp": "クール     ",
+      "en": "Ghoul"
+    },
+    {
+      "index": 12,
+      "dakuten_offset": "0x4898F",
+      "text_offset": "0x48997",
+      "max_len": 8,
+      "jp_dakuten": "        ",
+      "jp": "タイレック   ",
+      "en": "Tairek"
+    },
+    {
+      "index": 13,
+      "dakuten_offset": "0x4899F",
+      "text_offset": "0x489A7",
+      "max_len": 8,
+      "jp_dakuten": "        ",
+      "jp": "キャルカ    ",
+      "en": "Calca"
+    },
+    {
+      "index": 14,
+      "dakuten_offset": "0x489AF",
+      "text_offset": "0x489B7",
+      "max_len": 8,
+      "jp_dakuten": "゛   ゛   ",
+      "jp": "テスヘット   ",
+      "en": "DeathHed"
+    },
+    {
+      "index": 15,
+      "dakuten_offset": "0x489BF",
+      "text_offset": "0x489C7",
+      "max_len": 8,
+      "jp_dakuten": "        ",
+      "jp": "ヨコシー    ",
+      "en": "Yokosee"
+    },
+    {
+      "index": 16,
+      "dakuten_offset": "0x489CF",
+      "text_offset": "0x489D7",
+      "max_len": 8,
+      "jp_dakuten": "        ",
+      "jp": "ロックウォール ",
+      "en": "RockWall"
+    },
+    {
+      "index": 17,
+      "dakuten_offset": "0x489DF",
+      "text_offset": "0x489E7",
+      "max_len": 8,
+      "jp_dakuten": "        ",
+      "jp": "よろいへい   ",
+      "en": "ArmrSold"
+    },
+    {
+      "index": 18,
+      "dakuten_offset": "0x489EF",
+      "text_offset": "0x489F7",
+      "max_len": 8,
+      "jp_dakuten": "゛   ゛   ",
+      "jp": "テスフォク   ",
+      "en": "DeathFog"
+    },
+    {
+      "index": 19,
+      "dakuten_offset": "0x489FF",
+      "text_offset": "0x48A07",
+      "max_len": 8,
+      "jp_dakuten": "゛       ",
+      "jp": "ソロル     ",
+      "en": "Zorol"
+    },
+    {
+      "index": 20,
+      "dakuten_offset": "0x48A0F",
+      "text_offset": "0x48A17",
+      "max_len": 8,
+      "jp_dakuten": "゛   ゛   ",
+      "jp": "タークマサー  ",
+      "en": "DrkMothr"
+    },
+    {
+      "index": 21,
+      "dakuten_offset": "0x48A1F",
+      "text_offset": "0x48A27",
+      "max_len": 8,
+      "jp_dakuten": "  ゛     ",
+      "jp": "ランハック   ",
+      "en": "Ranback"
+    },
+    {
+      "index": 22,
+      "dakuten_offset": "0x48A2F",
+      "text_offset": "0x48A37",
+      "max_len": 8,
+      "jp_dakuten": "゛ ゛ ゛   ",
+      "jp": "ハルシーサ   ",
+      "en": "Barjisa"
+    },
+    {
+      "index": 23,
+      "dakuten_offset": "0x48A3F",
+      "text_offset": "0x48A47",
+      "max_len": 8,
+      "jp_dakuten": " ゛   ゛  ",
+      "jp": "かひのきょしん ",
+      "en": "MoldGint"
+    },
+    {
+      "index": 24,
+      "dakuten_offset": "0x48A4F",
+      "text_offset": "0x48A57",
+      "max_len": 8,
+      "jp_dakuten": "        ",
+      "jp": "ウニール    ",
+      "en": "Uneel"
+    },
+    {
+      "index": 25,
+      "dakuten_offset": "0x48A5F",
+      "text_offset": "0x48A67",
+      "max_len": 8,
+      "jp_dakuten": "        ",
+      "jp": "ししゃのよろい ",
+      "en": "DeadArmr"
+    },
+    {
+      "index": 26,
+      "dakuten_offset": "0x48A6F",
+      "text_offset": "0x48A77",
+      "max_len": 8,
+      "jp_dakuten": "゛  ゛    ",
+      "jp": "クラント    ",
+      "en": "Grand"
+    },
+    {
+      "index": 27,
+      "dakuten_offset": "0x48A7F",
+      "text_offset": "0x48A87",
+      "max_len": 8,
+      "jp_dakuten": "     ゛  ",
+      "jp": "ししゃのかけ  ",
+      "en": "DeadShdw"
+    },
+    {
+      "index": 28,
+      "dakuten_offset": "0x48A8F",
+      "text_offset": "0x48A97",
+      "max_len": 8,
+      "jp_dakuten": "        ",
+      "jp": "ねむりひめ   ",
+      "en": "SleepPrn"
+    },
+    {
+      "index": 29,
+      "dakuten_offset": "0x48A9F",
+      "text_offset": "0x48AA7",
+      "max_len": 8,
+      "jp_dakuten": "゛       ",
+      "jp": "カールー    ",
+      "en": "Garlu"
+    },
+    {
+      "index": 30,
+      "dakuten_offset": "0x48AAF",
+      "text_offset": "0x48AB7",
+      "max_len": 8,
+      "jp_dakuten": "゛       ",
+      "jp": "クレンクレック ",
+      "en": "Glenkrek"
+    },
+    {
+      "index": 31,
+      "dakuten_offset": "0x48ABF",
+      "text_offset": "0x48AC7",
+      "max_len": 8,
+      "jp_dakuten": "        ",
+      "jp": "シャカル    ",
+      "en": "Shakal"
+    },
+    {
+      "index": 32,
+      "dakuten_offset": "0x48ACF",
+      "text_offset": "0x48AD7",
+      "max_len": 8,
+      "jp_dakuten": "  ゜     ",
+      "jp": "しっふうたい  ",
+      "en": "GaleTrp"
+    },
+    {
+      "index": 33,
+      "dakuten_offset": "0x48ADF",
+      "text_offset": "0x48AE7",
+      "max_len": 8,
+      "jp_dakuten": "        ",
+      "jp": "りゅうきへい  ",
+      "en": "Dragoon"
+    },
+    {
+      "index": 34,
+      "dakuten_offset": "0x48AEF",
+      "text_offset": "0x48AF7",
+      "max_len": 8,
+      "jp_dakuten": "        ",
+      "jp": "まっさつへい  ",
+      "en": "Assassin"
+    },
+    {
+      "index": 35,
+      "dakuten_offset": "0x48AFF",
+      "text_offset": "0x48B07",
+      "max_len": 8,
+      "jp_dakuten": " ゛      ",
+      "jp": "ルカールー   ",
+      "en": "Lugaru"
+    },
+    {
+      "index": 36,
+      "dakuten_offset": "0x48B0F",
+      "text_offset": "0x48B17",
+      "max_len": 8,
+      "jp_dakuten": "        ",
+      "jp": "タラント    ",
+      "en": "Tarant"
+    },
+    {
+      "index": 37,
+      "dakuten_offset": "0x48B1F",
+      "text_offset": "0x48B27",
+      "max_len": 8,
+      "jp_dakuten": "゛゛      ",
+      "jp": "セクマ     ",
+      "en": "Zegma"
+    },
+    {
+      "index": 38,
+      "dakuten_offset": "0x48B2F",
+      "text_offset": "0x48B37",
+      "max_len": 8,
+      "jp_dakuten": "゛゛      ",
+      "jp": "ソクレイ    ",
+      "en": "Zogray"
+    },
+    {
+      "index": 39,
+      "dakuten_offset": "0x48B3F",
+      "text_offset": "0x48B47",
+      "max_len": 8,
+      "jp_dakuten": "   ゛    ",
+      "jp": "アシュヒー   ",
+      "en": "Ashby"
+    },
+    {
+      "index": 40,
+      "dakuten_offset": "0x48B4F",
+      "text_offset": "0x48B57",
+      "max_len": 8,
+      "jp_dakuten": "゛ ゛     ",
+      "jp": "クロサウル   ",
+      "en": "Grosaur"
+    },
+    {
+      "index": 41,
+      "dakuten_offset": "0x48B5F",
+      "text_offset": "0x48B67",
+      "max_len": 8,
+      "jp_dakuten": "        ",
+      "jp": "サーキレック  ",
+      "en": "Sarkilek"
+    },
+    {
+      "index": 42,
+      "dakuten_offset": "0x48B6F",
+      "text_offset": "0x48B77",
+      "max_len": 8,
+      "jp_dakuten": "        ",
+      "jp": "マオーン    ",
+      "en": "Maon"
+    },
+    {
+      "index": 43,
+      "dakuten_offset": "0x48B7F",
+      "text_offset": "0x48B87",
+      "max_len": 8,
+      "jp_dakuten": "        ",
+      "jp": "ワイワイ    ",
+      "en": "Waiwai"
+    },
+    {
+      "index": 44,
+      "dakuten_offset": "0x48B8F",
+      "text_offset": "0x48B97",
+      "max_len": 8,
+      "jp_dakuten": "  ゛     ",
+      "jp": "アンカン    ",
+      "en": "Angan"
+    },
+    {
+      "index": 45,
+      "dakuten_offset": "0x48B9F",
+      "text_offset": "0x48BA7",
+      "max_len": 8,
+      "jp_dakuten": "        ",
+      "jp": "チチュック   ",
+      "en": "Chichuk"
+    },
+    {
+      "index": 46,
+      "dakuten_offset": "0x48BAF",
+      "text_offset": "0x48BB7",
+      "max_len": 8,
+      "jp_dakuten": "゛  ゛    ",
+      "jp": "トロイト    ",
+      "en": "Droid"
+    },
+    {
+      "index": 47,
+      "dakuten_offset": "0x48BBF",
+      "text_offset": "0x48BC7",
+      "max_len": 8,
+      "jp_dakuten": "    ゛   ",
+      "jp": "かこのまほろし ",
+      "en": "PastIllu"
+    },
+    {
+      "index": 48,
+      "dakuten_offset": "0x48BCF",
+      "text_offset": "0x48BD7",
+      "max_len": 8,
+      "jp_dakuten": "  ゛     ",
+      "jp": "ならすもの   ",
+      "en": "Ruffian"
+    },
+    {
+      "index": 49,
+      "dakuten_offset": "0x48BDF",
+      "text_offset": "0x48BE7",
+      "max_len": 8,
+      "jp_dakuten": "  ゛     ",
+      "jp": "けいこへい   ",
+      "en": "Bodygrd"
+    },
+    {
+      "index": 50,
+      "dakuten_offset": "0x48BEF",
+      "text_offset": "0x48BF7",
+      "max_len": 8,
+      "jp_dakuten": "   ゛    ",
+      "jp": "よろいくんそう ",
+      "en": "ArmrSgt"
+    },
+    {
+      "index": 51,
+      "dakuten_offset": "0x48BFF",
+      "text_offset": "0x48C07",
+      "max_len": 8,
+      "jp_dakuten": "        ",
+      "jp": "ハーシク    ",
+      "en": "Harshik"
+    },
+    {
+      "index": 52,
+      "dakuten_offset": "0x48C0F",
+      "text_offset": "0x48C17",
+      "max_len": 8,
+      "jp_dakuten": "        ",
+      "jp": "ニョル     ",
+      "en": "Nyoru"
+    },
+    {
+      "index": 53,
+      "dakuten_offset": "0x48C1F",
+      "text_offset": "0x48C27",
+      "max_len": 8,
+      "jp_dakuten": "        ",
+      "jp": "オオイワタケ  ",
+      "en": "RockMush"
+    },
+    {
+      "index": 54,
+      "dakuten_offset": "0x48C2F",
+      "text_offset": "0x48C37",
+      "max_len": 8,
+      "jp_dakuten": "        ",
+      "jp": "ケムケム    ",
+      "en": "Kemukemu"
+    },
+    {
+      "index": 55,
+      "dakuten_offset": "0x48C3F",
+      "text_offset": "0x48C47",
+      "max_len": 8,
+      "jp_dakuten": "゛ ゛ ゛   ",
+      "jp": "フラシーサ   ",
+      "en": "Brajisa"
+    },
+    {
+      "index": 56,
+      "dakuten_offset": "0x48C4F",
+      "text_offset": "0x48C57",
+      "max_len": 8,
+      "jp_dakuten": "゛       ",
+      "jp": "ホーラー    ",
+      "en": "Bowler"
+    },
+    {
+      "index": 57,
+      "dakuten_offset": "0x48C5F",
+      "text_offset": "0x48C67",
+      "max_len": 8,
+      "jp_dakuten": "   ゛    ",
+      "jp": "アマーシュ   ",
+      "en": "Amarge"
+    },
+    {
+      "index": 58,
+      "dakuten_offset": "0x48C6F",
+      "text_offset": "0x48C77",
+      "max_len": 8,
+      "jp_dakuten": "゜       ",
+      "jp": "ホルクメアー  ",
+      "en": "Polkmeer"
+    },
+    {
+      "index": 59,
+      "dakuten_offset": "0x48C7F",
+      "text_offset": "0x48C87",
+      "max_len": 8,
+      "jp_dakuten": " ゛      ",
+      "jp": "レフラス    ",
+      "en": "Rebras"
+    },
+    {
+      "index": 60,
+      "dakuten_offset": "0x48C8F",
+      "text_offset": "0x48C97",
+      "max_len": 8,
+      "jp_dakuten": "  ゛     ",
+      "jp": "ランテオン   ",
+      "en": "Randeon"
+    },
+    {
+      "index": 61,
+      "dakuten_offset": "0x48C9F",
+      "text_offset": "0x48CA7",
+      "max_len": 8,
+      "jp_dakuten": "        ",
+      "jp": "エーミック   ",
+      "en": "Aemic"
+    },
+    {
+      "index": 62,
+      "dakuten_offset": "0x48CAF",
+      "text_offset": "0x48CB7",
+      "max_len": 8,
+      "jp_dakuten": "   ゛    ",
+      "jp": "アメルハ    ",
+      "en": "Amelba"
+    },
+    {
+      "index": 63,
+      "dakuten_offset": "0x48CBF",
+      "text_offset": "0x48CC7",
+      "max_len": 8,
+      "jp_dakuten": "   ゛ ゛  ",
+      "jp": "アメルハもとき ",
+      "en": "Amelba-M"
+    },
+    {
+      "index": 64,
+      "dakuten_offset": "0x48CCF",
+      "text_offset": "0x48CD7",
+      "max_len": 8,
+      "jp_dakuten": "   ゛    ",
+      "jp": "いわくすし   ",
+      "en": "RockBrkr"
+    },
+    {
+      "index": 65,
+      "dakuten_offset": "0x48CDF",
+      "text_offset": "0x48CE7",
+      "max_len": 8,
+      "jp_dakuten": " ゛   ゛  ",
+      "jp": "レフラスもとき ",
+      "en": "Rebras-M"
+    },
+    {
+      "index": 66,
+      "dakuten_offset": "0x48CEF",
+      "text_offset": "0x48CF7",
+      "max_len": 8,
+      "jp_dakuten": "     ゛  ",
+      "jp": "いかりのましん ",
+      "en": "WrathDmn"
+    },
+    {
+      "index": 67,
+      "dakuten_offset": "0x48CFF",
+      "text_offset": "0x48D07",
+      "max_len": 8,
+      "jp_dakuten": "        ",
+      "jp": "むほうもの   ",
+      "en": "Outlaw"
+    },
+    {
+      "index": 68,
+      "dakuten_offset": "0x48D0F",
+      "text_offset": "0x48D17",
+      "max_len": 8,
+      "jp_dakuten": "        ",
+      "jp": "ウォーリアー  ",
+      "en": "Warrior"
+    },
+    {
+      "index": 69,
+      "dakuten_offset": "0x48D1F",
+      "text_offset": "0x48D27",
+      "max_len": 8,
+      "jp_dakuten": " ゛      ",
+      "jp": "アソック    ",
+      "en": "Azock"
+    },
+    {
+      "index": 70,
+      "dakuten_offset": "0x48D2F",
+      "text_offset": "0x48D37",
+      "max_len": 8,
+      "jp_dakuten": "゜       ",
+      "jp": "ハーイ     ",
+      "en": "Pai"
+    },
+    {
+      "index": 71,
+      "dakuten_offset": "0x48D3F",
+      "text_offset": "0x48D47",
+      "max_len": 8,
+      "jp_dakuten": "゛  ゛    ",
+      "jp": "ケルアソック  ",
+      "en": "GelAzock"
+    },
+    {
+      "index": 72,
+      "dakuten_offset": "0x48D4F",
+      "text_offset": "0x48D57",
+      "max_len": 8,
+      "jp_dakuten": "゛ ゛     ",
+      "jp": "クラフ     ",
+      "en": "Grub"
+    },
+    {
+      "index": 73,
+      "dakuten_offset": "0x48D5F",
+      "text_offset": "0x48D67",
+      "max_len": 8,
+      "jp_dakuten": "゛       ",
+      "jp": "サイック    ",
+      "en": "Zaick"
+    },
+    {
+      "index": 74,
+      "dakuten_offset": "0x48D6F",
+      "text_offset": "0x48D77",
+      "max_len": 8,
+      "jp_dakuten": "゛ ゛     ",
+      "jp": "カルトム    ",
+      "en": "Galdom"
+    },
+    {
+      "index": 75,
+      "dakuten_offset": "0x48D7F",
+      "text_offset": "0x48D87",
+      "max_len": 8,
+      "jp_dakuten": "゛       ",
+      "jp": "セラムス    ",
+      "en": "Zelamus"
+    },
+    {
+      "index": 76,
+      "dakuten_offset": "0x48D8F",
+      "text_offset": "0x48D97",
+      "max_len": 8,
+      "jp_dakuten": "  ゛     ",
+      "jp": "ランテオン   ",
+      "en": "Randeon"
+    },
+    {
+      "index": 77,
+      "dakuten_offset": "0x48D9F",
+      "text_offset": "0x48DA7",
+      "max_len": 8,
+      "jp_dakuten": "   ゛    ",
+      "jp": "いわくすし   ",
+      "en": "RockBrkr"
+    },
+    {
+      "index": 78,
+      "dakuten_offset": "0x48DAF",
+      "text_offset": "0x48DB7",
+      "max_len": 8,
+      "jp_dakuten": " ゛      ",
+      "jp": "レフラス    ",
+      "en": "Rebras"
+    },
+    {
+      "index": 79,
+      "dakuten_offset": "0x48DBF",
+      "text_offset": "0x48DC7",
+      "max_len": 8,
+      "jp_dakuten": "   ゛    ",
+      "jp": "アメルハ    ",
+      "en": "Amelba"
+    },
+    {
+      "index": 80,
+      "dakuten_offset": "0x48DCF",
+      "text_offset": "0x48DD7",
+      "max_len": 8,
+      "jp_dakuten": "゛ ゛ ゛   ",
+      "jp": "ハルシーサ   ",
+      "en": "Barjisa"
+    },
+    {
+      "index": 81,
+      "dakuten_offset": "0x48DDF",
+      "text_offset": "0x48DE7",
+      "max_len": 8,
+      "jp_dakuten": "        ",
+      "jp": "シャカル    ",
+      "en": "Shakal"
+    },
+    {
+      "index": 82,
+      "dakuten_offset": "0x48DEF",
+      "text_offset": "0x48DF7",
+      "max_len": 8,
+      "jp_dakuten": "゜       ",
+      "jp": "ハーイカスタム ",
+      "en": "Pai-Cust"
+    },
+    {
+      "index": 83,
+      "dakuten_offset": "0x48DFF",
+      "text_offset": "0x48E07",
+      "max_len": 8,
+      "jp_dakuten": "゛ ゛     ",
+      "jp": "トルケロ    ",
+      "en": "Dorgelo"
+    },
+    {
+      "index": 84,
+      "dakuten_offset": "0x48E0F",
+      "text_offset": "0x48E17",
+      "max_len": 8,
+      "jp_dakuten": "      ゛ ",
+      "jp": "シューケマイサ ",
+      "en": "Shukmizr"
+    },
+    {
+      "index": 85,
+      "dakuten_offset": "0x48E1F",
+      "text_offset": "0x48E27",
+      "max_len": 8,
+      "jp_dakuten": " ゛      ",
+      "jp": "アフロル    ",
+      "en": "Abrol"
+    },
+    {
+      "index": 86,
+      "dakuten_offset": "0x48E2F",
+      "text_offset": "0x48E37",
+      "max_len": 8,
+      "jp_dakuten": " ゛      ",
+      "jp": "ソフラー    ",
+      "en": "Sobra"
+    },
+    {
+      "index": 87,
+      "dakuten_offset": "0x48E3F",
+      "text_offset": "0x48E47",
+      "max_len": 8,
+      "jp_dakuten": "゛       ",
+      "jp": "ソアラール   ",
+      "en": "Zoalar"
+    },
+    {
+      "index": 88,
+      "dakuten_offset": "0x48E4F",
+      "text_offset": "0x48E57",
+      "max_len": 8,
+      "jp_dakuten": "゛゛      ",
+      "jp": "シクスレット  ",
+      "en": "Zigslet"
+    },
+    {
+      "index": 89,
+      "dakuten_offset": "0x48E5F",
+      "text_offset": "0x48E67",
+      "max_len": 8,
+      "jp_dakuten": "゛゛      ",
+      "jp": "カスフォリント ",
+      "en": "Gazflint"
+    },
+    {
+      "index": 90,
+      "dakuten_offset": "0x48E6F",
+      "text_offset": "0x48E77",
+      "max_len": 8,
+      "jp_dakuten": "゛       ",
+      "jp": "ハルキール   ",
+      "en": "Valkier"
+    },
+    {
+      "index": 91,
+      "dakuten_offset": "0x48E7F",
+      "text_offset": "0x48E87",
+      "max_len": 8,
+      "jp_dakuten": " ゛      ",
+      "jp": "リキアック   ",
+      "en": "Ligiak"
+    },
+    {
+      "index": 92,
+      "dakuten_offset": "0x48E8F",
+      "text_offset": "0x48E97",
+      "max_len": 8,
+      "jp_dakuten": "゛  ゛    ",
+      "jp": "カラントール  ",
+      "en": "Galandor"
+    },
+    {
+      "index": 93,
+      "dakuten_offset": "0x48E9F",
+      "text_offset": "0x48EA7",
+      "max_len": 8,
+      "jp_dakuten": "  ゜     ",
+      "jp": "フーヒー    ",
+      "en": "Whoopee"
+    },
+    {
+      "index": 94,
+      "dakuten_offset": "0x48EAF",
+      "text_offset": "0x48EB7",
+      "max_len": 8,
+      "jp_dakuten": "        ",
+      "jp": "ハティー    ",
+      "en": "Hati"
+    },
+    {
+      "index": 95,
+      "dakuten_offset": "0x48EBF",
+      "text_offset": "0x48EC7",
+      "max_len": 8,
+      "jp_dakuten": "゛       ",
+      "jp": "スールしんかん ",
+      "en": "ZuulPrst"
+    },
+    {
+      "index": 96,
+      "dakuten_offset": "0x48ECF",
+      "text_offset": "0x48ED7",
+      "max_len": 8,
+      "jp_dakuten": " ゛  ゛   ",
+      "jp": "みきのくひ   ",
+      "en": "Rt.Head"
+    },
+    {
+      "index": 97,
+      "dakuten_offset": "0x48EDF",
+      "text_offset": "0x48EE7",
+      "max_len": 8,
+      "jp_dakuten": "      ゛ ",
+      "jp": "まんなかのくひ ",
+      "en": "Mid.Head"
+    },
+    {
+      "index": 98,
+      "dakuten_offset": "0x48EEF",
+      "text_offset": "0x48EF7",
+      "max_len": 8,
+      "jp_dakuten": " ゛   ゛  ",
+      "jp": "ひたりのくひ  ",
+      "en": "Lt.Head"
+    },
+    {
+      "index": 99,
+      "dakuten_offset": "0x48EFF",
+      "text_offset": "0x48F07",
+      "max_len": 8,
+      "jp_dakuten": "゛    ゛  ",
+      "jp": "クラのしんそう ",
+      "en": "GraHeart"
+    },
+    {
+      "index": 100,
+      "dakuten_offset": "0x48F0F",
+      "text_offset": "0x48F17",
+      "max_len": 8,
+      "jp_dakuten": "゛ ゛     ",
+      "jp": "コルハス    ",
+      "en": "Gorbas"
+    },
+    {
+      "index": 101,
+      "dakuten_offset": "0x48F1F",
+      "text_offset": "0x48F27",
+      "max_len": 8,
+      "jp_dakuten": "゛ ゛     ",
+      "jp": "コルハス    ",
+      "en": "Gorbas"
+    },
+    {
+      "index": 102,
+      "dakuten_offset": "0x48F2F",
+      "text_offset": "0x48F37",
+      "max_len": 8,
+      "jp_dakuten": "゛       ",
+      "jp": "スール     ",
+      "en": "Zuul"
+    },
+    {
+      "index": 103,
+      "dakuten_offset": "0x48F3F",
+      "text_offset": "0x48F47",
+      "max_len": 8,
+      "jp_dakuten": "゛       ",
+      "jp": "スール     ",
+      "en": "Zuul"
+    },
+    {
+      "index": 104,
+      "dakuten_offset": "0x48F4F",
+      "text_offset": "0x48F57",
+      "max_len": 8,
+      "jp_dakuten": "゛       ",
+      "jp": "スール     ",
+      "en": "Zuul"
+    },
+    {
+      "index": 105,
+      "dakuten_offset": "0x48F5F",
+      "text_offset": "0x48F67",
+      "max_len": 8,
+      "jp_dakuten": " ゛      ",
+      "jp": "かけつかい   ",
+      "en": "ShdwCast"
+    },
+    {
+      "index": 106,
+      "dakuten_offset": "0x48F6F",
+      "text_offset": "0x48F77",
+      "max_len": 8,
+      "jp_dakuten": "     ゛  ",
+      "jp": "あんこくまとう ",
+      "en": "DarkMage"
+    },
+    {
+      "index": 107,
+      "dakuten_offset": "0x48F7F",
+      "text_offset": "0x48F87",
+      "max_len": 8,
+      "jp_dakuten": "゛       ",
+      "jp": "スールしんかん ",
+      "en": "ZuulPrst"
+    },
+    {
+      "index": 108,
+      "dakuten_offset": "0x48F8F",
+      "text_offset": "0x48F97",
+      "max_len": 8,
+      "jp_dakuten": "゛       ",
+      "jp": "スールしんかん ",
+      "en": "ZuulPrst"
+    },
+    {
+      "index": 109,
+      "dakuten_offset": "0x48F9F",
+      "text_offset": "0x48FA7",
+      "max_len": 8,
+      "jp_dakuten": "゛       ",
+      "jp": "スールしんかん ",
+      "en": "ZuulPrst"
+    },
+    {
+      "index": 110,
+      "dakuten_offset": "0x48FAF",
+      "text_offset": "0x48FB7",
+      "max_len": 8,
+      "jp_dakuten": "゛       ",
+      "jp": "スールしんかん ",
+      "en": "ZuulPrst"
+    },
+    {
+      "index": 111,
+      "dakuten_offset": "0x48FBF",
+      "text_offset": "0x48FC7",
+      "max_len": 8,
+      "jp_dakuten": "゛       ",
+      "jp": "フレストラ   ",
+      "en": "Blestra"
+    }
+  ],
+  "items_and_gear": [
+    {
+      "index": 0,
+      "dakuten_offset": "0x49B6F",
+      "text_offset": "0x49B77",
+      "max_len": 8,
+      "jp_dakuten": " ゛゛     ",
+      "jp": "きすくすり   ",
+      "en": "Herb"
+    },
+    {
+      "index": 1,
+      "dakuten_offset": "0x49B7F",
+      "text_offset": "0x49B87",
+      "max_len": 8,
+      "jp_dakuten": "  ゛     ",
+      "jp": "エッタのひやく ",
+      "en": "Elixir"
+    },
+    {
+      "index": 2,
+      "dakuten_offset": "0x49B8F",
+      "text_offset": "0x49B97",
+      "max_len": 8,
+      "jp_dakuten": "゛       ",
+      "jp": "とくけしのはな ",
+      "en": "Antidote"
+    },
+    {
+      "index": 3,
+      "dakuten_offset": "0x49B9F",
+      "text_offset": "0x49BA7",
+      "max_len": 8,
+      "jp_dakuten": "   ゛    ",
+      "jp": "とかしさけ   ",
+      "en": "ThawSake"
+    },
+    {
+      "index": 4,
+      "dakuten_offset": "0x49BAF",
+      "text_offset": "0x49BB7",
+      "max_len": 8,
+      "jp_dakuten": "     ゛  ",
+      "jp": "つめたいみす  ",
+      "en": "ColdWatr"
+    },
+    {
+      "index": 5,
+      "dakuten_offset": "0x49BBF",
+      "text_offset": "0x49BC7",
+      "max_len": 8,
+      "jp_dakuten": "        ",
+      "jp": "ふっかつのいし ",
+      "en": "RevivStn"
+    },
+    {
+      "index": 6,
+      "dakuten_offset": "0x49BCF",
+      "text_offset": "0x49BD7",
+      "max_len": 8,
+      "jp_dakuten": " ゛  ゜   ",
+      "jp": "かきローフ   ",
+      "en": "HookRope"
+    },
+    {
+      "index": 7,
+      "dakuten_offset": "0x49BDF",
+      "text_offset": "0x49BE7",
+      "max_len": 8,
+      "jp_dakuten": "  ゛゛  ゛ ",
+      "jp": "ハントフリッシ ",
+      "en": "HndBridg"
+    },
+    {
+      "index": 8,
+      "dakuten_offset": "0x49BEF",
+      "text_offset": "0x49BF7",
+      "max_len": 8,
+      "jp_dakuten": " ゛   ゛  ",
+      "jp": "めしるしこひと ",
+      "en": "MarkDwrf"
+    },
+    {
+      "index": 9,
+      "dakuten_offset": "0x49BFF",
+      "text_offset": "0x49C07",
+      "max_len": 8,
+      "jp_dakuten": "        ",
+      "jp": "モールコール  ",
+      "en": "MoleCall"
+    },
+    {
+      "index": 10,
+      "dakuten_offset": "0x49C0F",
+      "text_offset": "0x49C17",
+      "max_len": 8,
+      "jp_dakuten": "゛ ゛     ",
+      "jp": "トラコンコール ",
+      "en": "DragCall"
+    },
+    {
+      "index": 11,
+      "dakuten_offset": "0x49C1F",
+      "text_offset": "0x49C27",
+      "max_len": 8,
+      "jp_dakuten": "        ",
+      "jp": "モンスターコール",
+      "en": "MnstCall"
+    },
+    {
+      "index": 12,
+      "dakuten_offset": "0x49C2F",
+      "text_offset": "0x49C37",
+      "max_len": 8,
+      "jp_dakuten": " ゛゛     ",
+      "jp": "なけはり    ",
+      "en": "Dart"
+    },
+    {
+      "index": 13,
+      "dakuten_offset": "0x49C3F",
+      "text_offset": "0x49C47",
+      "max_len": 8,
+      "jp_dakuten": "        ",
+      "jp": "ショットナイフ ",
+      "en": "ShotKnfe"
+    },
+    {
+      "index": 14,
+      "dakuten_offset": "0x49C4F",
+      "text_offset": "0x49C57",
+      "max_len": 8,
+      "jp_dakuten": "  ゛     ",
+      "jp": "まきひし    ",
+      "en": "Caltrop"
+    },
+    {
+      "index": 15,
+      "dakuten_offset": "0x49C5F",
+      "text_offset": "0x49C67",
+      "max_len": 8,
+      "jp_dakuten": "゛    ゛  ",
+      "jp": "とくのこなふくろ",
+      "en": "PoisnBag"
+    },
+    {
+      "index": 16,
+      "dakuten_offset": "0x49C6F",
+      "text_offset": "0x49C77",
+      "max_len": 8,
+      "jp_dakuten": "     ゛  ",
+      "jp": "とりつきこひと ",
+      "en": "HexDwarf"
+    },
+    {
+      "index": 17,
+      "dakuten_offset": "0x49C7F",
+      "text_offset": "0x49C87",
+      "max_len": 8,
+      "jp_dakuten": "      ゛ ",
+      "jp": "うなりなまくひ ",
+      "en": "HowlHead"
+    },
+    {
+      "index": 18,
+      "dakuten_offset": "0x49C8F",
+      "text_offset": "0x49C97",
+      "max_len": 8,
+      "jp_dakuten": "    ゛   ",
+      "jp": "フォトンホム  ",
+      "en": "PhotnBmb"
+    },
+    {
+      "index": 19,
+      "dakuten_offset": "0x49C9F",
+      "text_offset": "0x49CA7",
+      "max_len": 8,
+      "jp_dakuten": " ゛  ゛   ",
+      "jp": "すへりあふら  ",
+      "en": "SlipOil"
+    },
+    {
+      "index": 20,
+      "dakuten_offset": "0x49CAF",
+      "text_offset": "0x49CB7",
+      "max_len": 8,
+      "jp_dakuten": "    ゛   ",
+      "jp": "まよけみす   ",
+      "en": "WardWatr"
+    },
+    {
+      "index": 21,
+      "dakuten_offset": "0x49CBF",
+      "text_offset": "0x49CC7",
+      "max_len": 8,
+      "jp_dakuten": "     ゛  ",
+      "jp": "おいしいたへもの",
+      "en": "Food"
+    },
+    {
+      "index": 22,
+      "dakuten_offset": "0x49CCF",
+      "text_offset": "0x49CD7",
+      "max_len": 8,
+      "jp_dakuten": "        ",
+      "jp": "きれいなほうせき",
+      "en": "FineGem"
+    },
+    {
+      "index": 23,
+      "dakuten_offset": "0x49CDF",
+      "text_offset": "0x49CE7",
+      "max_len": 8,
+      "jp_dakuten": "        ",
+      "jp": "ちからのくるみ ",
+      "en": "PowerNut"
+    },
+    {
+      "index": 24,
+      "dakuten_offset": "0x49CEF",
+      "text_offset": "0x49CF7",
+      "max_len": 8,
+      "jp_dakuten": "        ",
+      "jp": "れきしのしょもつ",
+      "en": "HistBook"
+    },
+    {
+      "index": 25,
+      "dakuten_offset": "0x49CFF",
+      "text_offset": "0x49D07",
+      "max_len": 8,
+      "jp_dakuten": "  ゛     ",
+      "jp": "テーフルのあし ",
+      "en": "TableLeg"
+    },
+    {
+      "index": 26,
+      "dakuten_offset": "0x49D0F",
+      "text_offset": "0x49D17",
+      "max_len": 8,
+      "jp_dakuten": "        ",
+      "jp": "シーツ     ",
+      "en": "Sheet"
+    },
+    {
+      "index": 27,
+      "dakuten_offset": "0x49D1F",
+      "text_offset": "0x49D27",
+      "max_len": 8,
+      "jp_dakuten": "     ゛  ",
+      "jp": "つうこうてかた ",
+      "en": "Pass"
+    },
+    {
+      "index": 28,
+      "dakuten_offset": "0x49D2F",
+      "text_offset": "0x49D37",
+      "max_len": 8,
+      "jp_dakuten": "     ゛  ",
+      "jp": "ひかりのかき  ",
+      "en": "LightKey"
+    },
+    {
+      "index": 29,
+      "dakuten_offset": "0x49D3F",
+      "text_offset": "0x49D47",
+      "max_len": 8,
+      "jp_dakuten": "    ゛   ",
+      "jp": "とうのかき   ",
+      "en": "TowerKey"
+    },
+    {
+      "index": 30,
+      "dakuten_offset": "0x49D4F",
+      "text_offset": "0x49D57",
+      "max_len": 8,
+      "jp_dakuten": "゛       ",
+      "jp": "しゅもんのしょ ",
+      "en": "SpellBok"
+    },
+    {
+      "index": 31,
+      "dakuten_offset": "0x49D5F",
+      "text_offset": "0x49D67",
+      "max_len": 8,
+      "jp_dakuten": "     ゛  ",
+      "jp": "まほうのかき  ",
+      "en": "MagicKey"
+    },
+    {
+      "index": 32,
+      "dakuten_offset": "0x49D6F",
+      "text_offset": "0x49D77",
+      "max_len": 8,
+      "jp_dakuten": "        ",
+      "jp": "たいようのたま ",
+      "en": "SunOrb"
+    },
+    {
+      "index": 33,
+      "dakuten_offset": "0x49D7F",
+      "text_offset": "0x49D87",
+      "max_len": 8,
+      "jp_dakuten": "        ",
+      "jp": "あさやけのたま ",
+      "en": "DawnOrb"
+    },
+    {
+      "index": 34,
+      "dakuten_offset": "0x49D8F",
+      "text_offset": "0x49D97",
+      "max_len": 8,
+      "jp_dakuten": "  ゛     ",
+      "jp": "あおそらのたま ",
+      "en": "SkyOrb"
+    },
+    {
+      "index": 35,
+      "dakuten_offset": "0x49D9F",
+      "text_offset": "0x49DA7",
+      "max_len": 8,
+      "jp_dakuten": "        ",
+      "jp": "ゆうやけのたま ",
+      "en": "DuskOrb"
+    },
+    {
+      "index": 36,
+      "dakuten_offset": "0x49DAF",
+      "text_offset": "0x49DB7",
+      "max_len": 8,
+      "jp_dakuten": "  ゛     ",
+      "jp": "ほしそらのたま ",
+      "en": "StarOrb"
+    },
+    {
+      "index": 37,
+      "dakuten_offset": "0x49DBF",
+      "text_offset": "0x49DC7",
+      "max_len": 8,
+      "jp_dakuten": "゛  ゛  ゛ ",
+      "jp": "クランテのかき ",
+      "en": "GrandKey"
+    },
+    {
+      "index": 38,
+      "dakuten_offset": "0x49DCF",
+      "text_offset": "0x49DD7",
+      "max_len": 8,
+      "jp_dakuten": "゛ ゛     ",
+      "jp": "ティカンのませき",
+      "en": "DiganGem"
+    },
+    {
+      "index": 39,
+      "dakuten_offset": "0x49DDF",
+      "text_offset": "0x49DE7",
+      "max_len": 8,
+      "jp_dakuten": "    ゛   ",
+      "jp": "ふうけいか   ",
+      "en": "Painting"
+    },
+    {
+      "index": 40,
+      "dakuten_offset": "0x49DEF",
+      "text_offset": "0x49DF7",
+      "max_len": 8,
+      "jp_dakuten": "゛       ",
+      "jp": "ハッテリー   ",
+      "en": "Battery"
+    },
+    {
+      "index": 41,
+      "dakuten_offset": "0x49DFF",
+      "text_offset": "0x49E07",
+      "max_len": 8,
+      "jp_dakuten": " ゛      ",
+      "jp": "なそのまきもの ",
+      "en": "MystScrl"
+    },
+    {
+      "index": 42,
+      "dakuten_offset": "0x49E0F",
+      "text_offset": "0x49E17",
+      "max_len": 8,
+      "jp_dakuten": "゛   ゛   ",
+      "jp": "はくちふた   ",
+      "en": "GambleCd"
+    },
+    {
+      "index": 43,
+      "dakuten_offset": "0x49E1F",
+      "text_offset": "0x49E27",
+      "max_len": 8,
+      "jp_dakuten": " ゛  ゛   ",
+      "jp": "みかるふた   ",
+      "en": "AgilCard"
+    },
+    {
+      "index": 44,
+      "dakuten_offset": "0x49E2F",
+      "text_offset": "0x49E37",
+      "max_len": 8,
+      "jp_dakuten": "      ゛ ",
+      "jp": "はねのかみかさり",
+      "en": "FthrClip"
+    },
+    {
+      "index": 45,
+      "dakuten_offset": "0x49E3F",
+      "text_offset": "0x49E47",
+      "max_len": 8,
+      "jp_dakuten": "      ゛ ",
+      "jp": "クモのかみかさり",
+      "en": "SpdrClip"
+    },
+    {
+      "index": 46,
+      "dakuten_offset": "0x49E4F",
+      "text_offset": "0x49E57",
+      "max_len": 8,
+      "jp_dakuten": "     ゛  ",
+      "jp": "はりきりうてわ ",
+      "en": "ZealBand"
+    },
+    {
+      "index": 47,
+      "dakuten_offset": "0x49E5F",
+      "text_offset": "0x49E67",
+      "max_len": 8,
+      "jp_dakuten": "゛ ゛   ゛ ",
+      "jp": "ティカンのゆひわ",
+      "en": "DiganRng"
+    },
+    {
+      "index": 48,
+      "dakuten_offset": "0x49E6F",
+      "text_offset": "0x49E77",
+      "max_len": 8,
+      "jp_dakuten": "     ゛  ",
+      "jp": "いのりのゆひわ ",
+      "en": "PrayRing"
+    },
+    {
+      "index": 49,
+      "dakuten_offset": "0x49E7F",
+      "text_offset": "0x49E87",
+      "max_len": 8,
+      "jp_dakuten": "  ゛ ゛   ",
+      "jp": "レーサーカン  ",
+      "en": "L.Gun"
+    },
+    {
+      "index": 50,
+      "dakuten_offset": "0x49E8F",
+      "text_offset": "0x49E97",
+      "max_len": 8,
+      "jp_dakuten": " ゛      ",
+      "jp": "こかたな    ",
+      "en": "Dagger"
+    },
+    {
+      "index": 51,
+      "dakuten_offset": "0x49E9F",
+      "text_offset": "0x49EA7",
+      "max_len": 8,
+      "jp_dakuten": "  ゛    ゜",
+      "jp": "ニートルウィッフ",
+      "en": "NeedlWhp"
+    },
+    {
+      "index": 52,
+      "dakuten_offset": "0x49EAF",
+      "text_offset": "0x49EB7",
+      "max_len": 8,
+      "jp_dakuten": "     ゛  ",
+      "jp": "アクアロット  ",
+      "en": "AquaRod"
+    },
+    {
+      "index": 53,
+      "dakuten_offset": "0x49EBF",
+      "text_offset": "0x49EC7",
+      "max_len": 8,
+      "jp_dakuten": "     ゛  ",
+      "jp": "ムーンロット  ",
+      "en": "MoonRod"
+    },
+    {
+      "index": 54,
+      "dakuten_offset": "0x49ECF",
+      "text_offset": "0x49ED7",
+      "max_len": 8,
+      "jp_dakuten": "   ゛    ",
+      "jp": "くさりかま   ",
+      "en": "ChainSck"
+    },
+    {
+      "index": 55,
+      "dakuten_offset": "0x49EDF",
+      "text_offset": "0x49EE7",
+      "max_len": 8,
+      "jp_dakuten": "  ゛     ",
+      "jp": "せいとうのけん ",
+      "en": "BrnzSwrd"
+    },
+    {
+      "index": 56,
+      "dakuten_offset": "0x49EEF",
+      "text_offset": "0x49EF7",
+      "max_len": 8,
+      "jp_dakuten": "゛ ゛   ゛ ",
+      "jp": "トラコンのきは ",
+      "en": "DragFang"
+    },
+    {
+      "index": 57,
+      "dakuten_offset": "0x49EFF",
+      "text_offset": "0x49F07",
+      "max_len": 8,
+      "jp_dakuten": " ゛  ゛   ",
+      "jp": "なくりてふくろ ",
+      "en": "BrawlGlv"
+    },
+    {
+      "index": 58,
+      "dakuten_offset": "0x49F0F",
+      "text_offset": "0x49F17",
+      "max_len": 8,
+      "jp_dakuten": "     ゛  ",
+      "jp": "ソーラロット  ",
+      "en": "SolarRod"
+    },
+    {
+      "index": 59,
+      "dakuten_offset": "0x49F1F",
+      "text_offset": "0x49F27",
+      "max_len": 8,
+      "jp_dakuten": " ゛゛     ",
+      "jp": "かきつめのやり ",
+      "en": "TalonSpr"
+    },
+    {
+      "index": 60,
+      "dakuten_offset": "0x49F2F",
+      "text_offset": "0x49F37",
+      "max_len": 8,
+      "jp_dakuten": " ゛      ",
+      "jp": "みかきいしのけん",
+      "en": "FlintSwd"
+    },
+    {
+      "index": 61,
+      "dakuten_offset": "0x49F3F",
+      "text_offset": "0x49F47",
+      "max_len": 8,
+      "jp_dakuten": "   ゛    ",
+      "jp": "ほしくすのゆみや",
+      "en": "StarBow"
+    },
+    {
+      "index": 62,
+      "dakuten_offset": "0x49F4F",
+      "text_offset": "0x49F57",
+      "max_len": 8,
+      "jp_dakuten": " ゛      ",
+      "jp": "みすきりのかたな",
+      "en": "WtrBlade"
+    },
+    {
+      "index": 63,
+      "dakuten_offset": "0x49F5F",
+      "text_offset": "0x49F67",
+      "max_len": 8,
+      "jp_dakuten": "゜       ",
+      "jp": "ホールアックス ",
+      "en": "Poleaxe"
+    },
+    {
+      "index": 64,
+      "dakuten_offset": "0x49F6F",
+      "text_offset": "0x49F77",
+      "max_len": 8,
+      "jp_dakuten": "  ゛   ゛ ",
+      "jp": "サンターロット ",
+      "en": "ThndrRod"
+    },
+    {
+      "index": 65,
+      "dakuten_offset": "0x49F7F",
+      "text_offset": "0x49F87",
+      "max_len": 8,
+      "jp_dakuten": "        ",
+      "jp": "ほのおのゆみや ",
+      "en": "FlameBow"
+    },
+    {
+      "index": 66,
+      "dakuten_offset": "0x49F8F",
+      "text_offset": "0x49F97",
+      "max_len": 8,
+      "jp_dakuten": "     ゛  ",
+      "jp": "ツインソート  ",
+      "en": "TwinSwrd"
+    },
+    {
+      "index": 67,
+      "dakuten_offset": "0x49F9F",
+      "text_offset": "0x49FA7",
+      "max_len": 8,
+      "jp_dakuten": " ゛   ゛  ",
+      "jp": "かせきりなきなた",
+      "en": "WindNagi"
+    },
+    {
+      "index": 68,
+      "dakuten_offset": "0x49FAF",
+      "text_offset": "0x49FB7",
+      "max_len": 8,
+      "jp_dakuten": "   ゛    ",
+      "jp": "ゆきしふきのけん",
+      "en": "FrostSwd"
+    },
+    {
+      "index": 69,
+      "dakuten_offset": "0x49FBF",
+      "text_offset": "0x49FC7",
+      "max_len": 8,
+      "jp_dakuten": "゛       ",
+      "jp": "ハトルアックス ",
+      "en": "BatlAxe"
+    },
+    {
+      "index": 70,
+      "dakuten_offset": "0x49FCF",
+      "text_offset": "0x49FD7",
+      "max_len": 8,
+      "jp_dakuten": " ゛  ゛   ",
+      "jp": "えくりてふくろ ",
+      "en": "GougeGlv"
+    },
+    {
+      "index": 71,
+      "dakuten_offset": "0x49FDF",
+      "text_offset": "0x49FE7",
+      "max_len": 8,
+      "jp_dakuten": "        ",
+      "jp": "はやてのゆみや ",
+      "en": "GaleBow"
+    },
+    {
+      "index": 72,
+      "dakuten_offset": "0x49FEF",
+      "text_offset": "0x49FF7",
+      "max_len": 8,
+      "jp_dakuten": "        ",
+      "jp": "はやてのけん  ",
+      "en": "GaleSwrd"
+    },
+    {
+      "index": 73,
+      "dakuten_offset": "0x49FFF",
+      "text_offset": "0x4A007",
+      "max_len": 8,
+      "jp_dakuten": "      ゛ ",
+      "jp": "やまねこのきは ",
+      "en": "LynxFang"
+    },
+    {
+      "index": 74,
+      "dakuten_offset": "0x4A00F",
+      "text_offset": "0x4A017",
+      "max_len": 8,
+      "jp_dakuten": "゛ ゛     ",
+      "jp": "とくしゃのけん ",
+      "en": "ViperSwd"
+    },
+    {
+      "index": 75,
+      "dakuten_offset": "0x4A01F",
+      "text_offset": "0x4A027",
+      "max_len": 8,
+      "jp_dakuten": "   ゛゛ ゛ ",
+      "jp": "マイントホンハー",
+      "en": "MindBmbr"
+    },
+    {
+      "index": 76,
+      "dakuten_offset": "0x4A02F",
+      "text_offset": "0x4A037",
+      "max_len": 8,
+      "jp_dakuten": "    ゛   ",
+      "jp": "かえんてふくろ ",
+      "en": "FlameGlv"
+    },
+    {
+      "index": 77,
+      "dakuten_offset": "0x4A03F",
+      "text_offset": "0x4A047",
+      "max_len": 8,
+      "jp_dakuten": "        ",
+      "jp": "はかいのおの  ",
+      "en": "RuinAxe"
+    },
+    {
+      "index": 78,
+      "dakuten_offset": "0x4A04F",
+      "text_offset": "0x4A057",
+      "max_len": 8,
+      "jp_dakuten": "      ゜ ",
+      "jp": "サイコウィッフ ",
+      "en": "PsycWhip"
+    },
+    {
+      "index": 79,
+      "dakuten_offset": "0x4A05F",
+      "text_offset": "0x4A067",
+      "max_len": 8,
+      "jp_dakuten": "   ゛    ",
+      "jp": "サイコハスター ",
+      "en": "PsycBust"
+    },
+    {
+      "index": 80,
+      "dakuten_offset": "0x4A06F",
+      "text_offset": "0x4A077",
+      "max_len": 8,
+      "jp_dakuten": "      ゛ ",
+      "jp": "サイコアームス ",
+      "en": "PsycArms"
+    },
+    {
+      "index": 81,
+      "dakuten_offset": "0x4A07F",
+      "text_offset": "0x4A087",
+      "max_len": 8,
+      "jp_dakuten": "   ゛    ",
+      "jp": "サイコフラスター",
+      "en": "PsycBlst"
+    },
+    {
+      "index": 82,
+      "dakuten_offset": "0x4A08F",
+      "text_offset": "0x4A097",
+      "max_len": 8,
+      "jp_dakuten": "゛ ゛   ゛ ",
+      "jp": "コルティロット ",
+      "en": "GoldyRod"
+    },
+    {
+      "index": 83,
+      "dakuten_offset": "0x4A09F",
+      "text_offset": "0x4A0A7",
+      "max_len": 8,
+      "jp_dakuten": "        ",
+      "jp": "ユリアナイフ  ",
+      "en": "YuliaKnf"
+    },
+    {
+      "index": 84,
+      "dakuten_offset": "0x4A0AF",
+      "text_offset": "0x4A0B7",
+      "max_len": 8,
+      "jp_dakuten": "     ゛  ",
+      "jp": "アイルソート  ",
+      "en": "IsleSwrd"
+    },
+    {
+      "index": 85,
+      "dakuten_offset": "0x4A0BF",
+      "text_offset": "0x4A0C7",
+      "max_len": 8,
+      "jp_dakuten": "    ゛   ",
+      "jp": "まけんルウァ  ",
+      "en": "LuvaSwrd"
+    },
+    {
+      "index": 86,
+      "dakuten_offset": "0x4A0CF",
+      "text_offset": "0x4A0D7",
+      "max_len": 8,
+      "jp_dakuten": "        ",
+      "jp": "いのりのたま  ",
+      "en": "PrayrOrb"
+    },
+    {
+      "index": 87,
+      "dakuten_offset": "0x4A0DF",
+      "text_offset": "0x4A0E7",
+      "max_len": 8,
+      "jp_dakuten": "  ゛     ",
+      "jp": "レイハスター  ",
+      "en": "RayBustr"
+    },
+    {
+      "index": 88,
+      "dakuten_offset": "0x4A0EF",
+      "text_offset": "0x4A0F7",
+      "max_len": 8,
+      "jp_dakuten": "  ゛  ゛  ",
+      "jp": "レイフレート  ",
+      "en": "RayBlade"
+    },
+    {
+      "index": 89,
+      "dakuten_offset": "0x4A0FF",
+      "text_offset": "0x4A107",
+      "max_len": 8,
+      "jp_dakuten": "    ゛   ",
+      "jp": "レイソート   ",
+      "en": "RaySword"
+    },
+    {
+      "index": 90,
+      "dakuten_offset": "0x4A10F",
+      "text_offset": "0x4A117",
+      "max_len": 8,
+      "jp_dakuten": "        ",
+      "jp": "うちゅうふく  ",
+      "en": "SpcSuit"
+    },
+    {
+      "index": 91,
+      "dakuten_offset": "0x4A11F",
+      "text_offset": "0x4A127",
+      "max_len": 8,
+      "jp_dakuten": "  ゛     ",
+      "jp": "うすころも   ",
+      "en": "ThinRobe"
+    },
+    {
+      "index": 92,
+      "dakuten_offset": "0x4A12F",
+      "text_offset": "0x4A137",
+      "max_len": 8,
+      "jp_dakuten": "        ",
+      "jp": "ぬののふく   ",
+      "en": "Cloth"
+    },
+    {
+      "index": 93,
+      "dakuten_offset": "0x4A13F",
+      "text_offset": "0x4A147",
+      "max_len": 8,
+      "jp_dakuten": " ゛      ",
+      "jp": "まとうふく   ",
+      "en": "MageRobe"
+    },
+    {
+      "index": 94,
+      "dakuten_offset": "0x4A14F",
+      "text_offset": "0x4A157",
+      "max_len": 8,
+      "jp_dakuten": " ゛  ゛   ",
+      "jp": "かせのはころも ",
+      "en": "WindCape"
+    },
+    {
+      "index": 95,
+      "dakuten_offset": "0x4A15F",
+      "text_offset": "0x4A167",
+      "max_len": 8,
+      "jp_dakuten": "     ゛  ",
+      "jp": "くさりかたひら ",
+      "en": "ChainMil"
+    },
+    {
+      "index": 96,
+      "dakuten_offset": "0x4A16F",
+      "text_offset": "0x4A177",
+      "max_len": 8,
+      "jp_dakuten": "  ゜     ",
+      "jp": "はっはのころも ",
+      "en": "LeafRobe"
+    },
+    {
+      "index": 97,
+      "dakuten_offset": "0x4A17F",
+      "text_offset": "0x4A187",
+      "max_len": 8,
+      "jp_dakuten": "        ",
+      "jp": "かわのよろい  ",
+      "en": "LthrArmr"
+    },
+    {
+      "index": 98,
+      "dakuten_offset": "0x4A18F",
+      "text_offset": "0x4A197",
+      "max_len": 8,
+      "jp_dakuten": "゛   ゛   ",
+      "jp": "きんのまとうふく",
+      "en": "SilvRobe"
+    },
+    {
+      "index": 99,
+      "dakuten_offset": "0x4A19F",
+      "text_offset": "0x4A1A7",
+      "max_len": 8,
+      "jp_dakuten": "゛    ゛  ",
+      "jp": "きんのうすころも",
+      "en": "SilvSilk"
+    },
+    {
+      "index": 100,
+      "dakuten_offset": "0x4A1AF",
+      "text_offset": "0x4A1B7",
+      "max_len": 8,
+      "jp_dakuten": "        ",
+      "jp": "うろこよろい  ",
+      "en": "ScaleArm"
+    },
+    {
+      "index": 101,
+      "dakuten_offset": "0x4A1BF",
+      "text_offset": "0x4A1C7",
+      "max_len": 8,
+      "jp_dakuten": "   ゜    ",
+      "jp": "ハーフフレート ",
+      "en": "HalfPlat"
+    },
+    {
+      "index": 102,
+      "dakuten_offset": "0x4A1CF",
+      "text_offset": "0x4A1D7",
+      "max_len": 8,
+      "jp_dakuten": "        ",
+      "jp": "てつのよろい  ",
+      "en": "IronArmr"
+    },
+    {
+      "index": 103,
+      "dakuten_offset": "0x4A1DF",
+      "text_offset": "0x4A1E7",
+      "max_len": 8,
+      "jp_dakuten": " ゛      ",
+      "jp": "みかきよろい  ",
+      "en": "ShineArm"
+    },
+    {
+      "index": 104,
+      "dakuten_offset": "0x4A1EF",
+      "text_offset": "0x4A1F7",
+      "max_len": 8,
+      "jp_dakuten": "        ",
+      "jp": "きんのよろい  ",
+      "en": "GoldArmr"
+    },
+    {
+      "index": 105,
+      "dakuten_offset": "0x4A1FF",
+      "text_offset": "0x4A207",
+      "max_len": 8,
+      "jp_dakuten": " ゛ ゛    ",
+      "jp": "みすしふきのふく",
+      "en": "AquaVest"
+    },
+    {
+      "index": 106,
+      "dakuten_offset": "0x4A20F",
+      "text_offset": "0x4A217",
+      "max_len": 8,
+      "jp_dakuten": "     ゛  ",
+      "jp": "ひかりのはころも",
+      "en": "LghtCape"
+    },
+    {
+      "index": 107,
+      "dakuten_offset": "0x4A21F",
+      "text_offset": "0x4A227",
+      "max_len": 8,
+      "jp_dakuten": " ゛      ",
+      "jp": "はかねのよろい ",
+      "en": "SteelArm"
+    },
+    {
+      "index": 108,
+      "dakuten_offset": "0x4A22F",
+      "text_offset": "0x4A237",
+      "max_len": 8,
+      "jp_dakuten": "  ゛     ",
+      "jp": "とつけきよろい ",
+      "en": "AsltArmr"
+    },
+    {
+      "index": 109,
+      "dakuten_offset": "0x4A23F",
+      "text_offset": "0x4A247",
+      "max_len": 8,
+      "jp_dakuten": " ゛      ",
+      "jp": "とけよろい   ",
+      "en": "SpikArmr"
+    },
+    {
+      "index": 110,
+      "dakuten_offset": "0x4A24F",
+      "text_offset": "0x4A257",
+      "max_len": 8,
+      "jp_dakuten": "        ",
+      "jp": "かみのけのころも",
+      "en": "HairRobe"
+    },
+    {
+      "index": 111,
+      "dakuten_offset": "0x4A25F",
+      "text_offset": "0x4A267",
+      "max_len": 8,
+      "jp_dakuten": "゛゛      ",
+      "jp": "ハウァリスよろい",
+      "en": "BavArmr"
+    },
+    {
+      "index": 112,
+      "dakuten_offset": "0x4A26F",
+      "text_offset": "0x4A277",
+      "max_len": 8,
+      "jp_dakuten": "゛       ",
+      "jp": "とくけしのころも",
+      "en": "AntdRobe"
+    },
+    {
+      "index": 113,
+      "dakuten_offset": "0x4A27F",
+      "text_offset": "0x4A287",
+      "max_len": 8,
+      "jp_dakuten": "゛       ",
+      "jp": "しゃもんのよろい",
+      "en": "ViprArmr"
+    },
+    {
+      "index": 114,
+      "dakuten_offset": "0x4A28F",
+      "text_offset": "0x4A297",
+      "max_len": 8,
+      "jp_dakuten": "  ゛   ゛ ",
+      "jp": "はやかけローフ ",
+      "en": "DashRobe"
+    },
+    {
+      "index": 115,
+      "dakuten_offset": "0x4A29F",
+      "text_offset": "0x4A2A7",
+      "max_len": 8,
+      "jp_dakuten": " ゛      ",
+      "jp": "きはのかっちゅう",
+      "en": "FangArmr"
+    },
+    {
+      "index": 116,
+      "dakuten_offset": "0x4A2AF",
+      "text_offset": "0x4A2B7",
+      "max_len": 8,
+      "jp_dakuten": " ゛      ",
+      "jp": "はしきよろい  ",
+      "en": "RpelArmr"
+    },
+    {
+      "index": 117,
+      "dakuten_offset": "0x4A2BF",
+      "text_offset": "0x4A2C7",
+      "max_len": 8,
+      "jp_dakuten": "        ",
+      "jp": "まりょくのふく ",
+      "en": "ManaRobe"
+    },
+    {
+      "index": 118,
+      "dakuten_offset": "0x4A2CF",
+      "text_offset": "0x4A2D7",
+      "max_len": 8,
+      "jp_dakuten": "        ",
+      "jp": "ちからのよろい ",
+      "en": "PowrArmr"
+    },
+    {
+      "index": 119,
+      "dakuten_offset": "0x4A2DF",
+      "text_offset": "0x4A2E7",
+      "max_len": 8,
+      "jp_dakuten": "      ゛ ",
+      "jp": "リュエのローフ ",
+      "en": "LyueRobe"
+    },
+    {
+      "index": 120,
+      "dakuten_offset": "0x4A2EF",
+      "text_offset": "0x4A2F7",
+      "max_len": 8,
+      "jp_dakuten": "        ",
+      "jp": "アンナのマント ",
+      "en": "AnnaCape"
+    },
+    {
+      "index": 121,
+      "dakuten_offset": "0x4A2FF",
+      "text_offset": "0x4A307",
+      "max_len": 8,
+      "jp_dakuten": "    ゛   ",
+      "jp": "コルムのとうい ",
+      "en": "KorumVst"
+    },
+    {
+      "index": 122,
+      "dakuten_offset": "0x4A30F",
+      "text_offset": "0x4A317",
+      "max_len": 8,
+      "jp_dakuten": "        ",
+      "jp": "カイルのよろい ",
+      "en": "KyleArmr"
+    },
+    {
+      "index": 123,
+      "dakuten_offset": "0x4A31F",
+      "text_offset": "0x4A327",
+      "max_len": 8,
+      "jp_dakuten": " ゛      ",
+      "jp": "よけんのほうい ",
+      "en": "SeerRobe"
+    },
+    {
+      "index": 124,
+      "dakuten_offset": "0x4A32F",
+      "text_offset": "0x4A337",
+      "max_len": 8,
+      "jp_dakuten": "     ゛  ",
+      "jp": "みこのうすころも",
+      "en": "MdnSilk"
+    },
+    {
+      "index": 125,
+      "dakuten_offset": "0x4A33F",
+      "text_offset": "0x4A347",
+      "max_len": 8,
+      "jp_dakuten": "゜  ゛    ",
+      "jp": "ハワートスーツ ",
+      "en": "PowrSuit"
+    },
+    {
+      "index": 126,
+      "dakuten_offset": "0x4A34F",
+      "text_offset": "0x4A357",
+      "max_len": 8,
+      "jp_dakuten": "        ",
+      "jp": "かわのたて   ",
+      "en": "LthrShld"
+    },
+    {
+      "index": 127,
+      "dakuten_offset": "0x4A35F",
+      "text_offset": "0x4A367",
+      "max_len": 8,
+      "jp_dakuten": "        ",
+      "jp": "かすみのたて  ",
+      "en": "MistShld"
+    },
+    {
+      "index": 128,
+      "dakuten_offset": "0x4A36F",
+      "text_offset": "0x4A377",
+      "max_len": 8,
+      "jp_dakuten": "        ",
+      "jp": "てつのたて   ",
+      "en": "IronShld"
+    },
+    {
+      "index": 129,
+      "dakuten_offset": "0x4A37F",
+      "text_offset": "0x4A387",
+      "max_len": 8,
+      "jp_dakuten": "        ",
+      "jp": "まほうのたて  ",
+      "en": "MagiShld"
+    },
+    {
+      "index": 130,
+      "dakuten_offset": "0x4A38F",
+      "text_offset": "0x4A397",
+      "max_len": 8,
+      "jp_dakuten": "      ゛ ",
+      "jp": "ハーフシールト ",
+      "en": "HalfShld"
+    },
+    {
+      "index": 131,
+      "dakuten_offset": "0x4A39F",
+      "text_offset": "0x4A3A7",
+      "max_len": 8,
+      "jp_dakuten": "        ",
+      "jp": "こうらのたて  ",
+      "en": "ShelShld"
+    },
+    {
+      "index": 132,
+      "dakuten_offset": "0x4A3AF",
+      "text_offset": "0x4A3B7",
+      "max_len": 8,
+      "jp_dakuten": "    ゛   ",
+      "jp": "かえんはしき  ",
+      "en": "FireShld"
+    },
+    {
+      "index": 133,
+      "dakuten_offset": "0x4A3BF",
+      "text_offset": "0x4A3C7",
+      "max_len": 8,
+      "jp_dakuten": "  ゛     ",
+      "jp": "おにつらのたて ",
+      "en": "OgreShld"
+    },
+    {
+      "index": 134,
+      "dakuten_offset": "0x4A3CF",
+      "text_offset": "0x4A3D7",
+      "max_len": 8,
+      "jp_dakuten": "     ゛  ",
+      "jp": "ラムシールト  ",
+      "en": "RamShld"
+    },
+    {
+      "index": 135,
+      "dakuten_offset": "0x4A3DF",
+      "text_offset": "0x4A3E7",
+      "max_len": 8,
+      "jp_dakuten": "     ゛  ",
+      "jp": "ネオシールト  ",
+      "en": "NeoShld"
+    },
+    {
+      "index": 136,
+      "dakuten_offset": "0x4A3EF",
+      "text_offset": "0x4A3F7",
+      "max_len": 8,
+      "jp_dakuten": "      ゛ ",
+      "jp": "サイコシールト ",
+      "en": "PsycShld"
+    },
+    {
+      "index": 137,
+      "dakuten_offset": "0x4A3FF",
+      "text_offset": "0x4A407",
+      "max_len": 8,
+      "jp_dakuten": "        ",
+      "jp": "ヘルメット   ",
+      "en": "Helmet"
+    },
+    {
+      "index": 138,
+      "dakuten_offset": "0x4A40F",
+      "text_offset": "0x4A417",
+      "max_len": 8,
+      "jp_dakuten": "   ゛    ",
+      "jp": "かわのほうし  ",
+      "en": "LthrCap"
+    },
+    {
+      "index": 139,
+      "dakuten_offset": "0x4A41F",
+      "text_offset": "0x4A427",
+      "max_len": 8,
+      "jp_dakuten": "   ゛    ",
+      "jp": "てつかふと   ",
+      "en": "IronHelm"
+    },
+    {
+      "index": 140,
+      "dakuten_offset": "0x4A42F",
+      "text_offset": "0x4A437",
+      "max_len": 8,
+      "jp_dakuten": "    ゛   ",
+      "jp": "いのりのほうし ",
+      "en": "PrayCap"
+    },
+    {
+      "index": 141,
+      "dakuten_offset": "0x4A43F",
+      "text_offset": "0x4A447",
+      "max_len": 8,
+      "jp_dakuten": "    ゛   ",
+      "jp": "こおりのほうし ",
+      "en": "IceCap"
+    },
+    {
+      "index": 142,
+      "dakuten_offset": "0x4A44F",
+      "text_offset": "0x4A457",
+      "max_len": 8,
+      "jp_dakuten": "  ゛  ゛  ",
+      "jp": "とつけきかふと ",
+      "en": "AsltHelm"
+    },
+    {
+      "index": 143,
+      "dakuten_offset": "0x4A45F",
+      "text_offset": "0x4A467",
+      "max_len": 8,
+      "jp_dakuten": "゜     ゛ ",
+      "jp": "ハンサーヘット ",
+      "en": "PanthHed"
+    },
+    {
+      "index": 144,
+      "dakuten_offset": "0x4A46F",
+      "text_offset": "0x4A477",
+      "max_len": 8,
+      "jp_dakuten": "        ",
+      "jp": "いしのほっかむり",
+      "en": "StonHood"
+    },
+    {
+      "index": 145,
+      "dakuten_offset": "0x4A47F",
+      "text_offset": "0x4A487",
+      "max_len": 8,
+      "jp_dakuten": "        ",
+      "jp": "みこのかんむり ",
+      "en": "MdnCrown"
+    },
+    {
+      "index": 146,
+      "dakuten_offset": "0x4A48F",
+      "text_offset": "0x4A497",
+      "max_len": 8,
+      "jp_dakuten": "        ",
+      "jp": "ソルヘルム   ",
+      "en": "SolHelm"
+    },
+    {
+      "index": 147,
+      "dakuten_offset": "0x4A49F",
+      "text_offset": "0x4A4A7",
+      "max_len": 8,
+      "jp_dakuten": "゛       ",
+      "jp": "ふき      ",
+      "en": "Weapons"
+    },
+    {
+      "index": 148,
+      "dakuten_offset": "0x4A4AF",
+      "text_offset": "0x4A4B7",
+      "max_len": 8,
+      "jp_dakuten": "゛ ゛     ",
+      "jp": "ほうく     ",
+      "en": "Armor"
+    },
+    {
+      "index": 149,
+      "dakuten_offset": "0x4A4BF",
+      "text_offset": "0x4A4C7",
+      "max_len": 8,
+      "jp_dakuten": "゛ ゛     ",
+      "jp": "とうく     ",
+      "en": "Items"
+    }
+  ],
+  "spells_and_ailments": [
+    {
+      "index": 0,
+      "dakuten_offset": "0x4A4DF",
+      "text_offset": "0x4A4E7",
+      "max_len": 8,
+      "jp_dakuten": "        ",
+      "jp": "ちゆ      ",
+      "en": "Heal"
+    },
+    {
+      "index": 1,
+      "dakuten_offset": "0x4A4EF",
+      "text_offset": "0x4A4F7",
+      "max_len": 8,
+      "jp_dakuten": "        ",
+      "jp": "かいゆ     ",
+      "en": "HealMore"
+    },
+    {
+      "index": 2,
+      "dakuten_offset": "0x4A4FF",
+      "text_offset": "0x4A507",
+      "max_len": 8,
+      "jp_dakuten": "゛       ",
+      "jp": "せんかい    ",
+      "en": "FullHeal"
+    },
+    {
+      "index": 3,
+      "dakuten_offset": "0x4A50F",
+      "text_offset": "0x4A517",
+      "max_len": 8,
+      "jp_dakuten": "        ",
+      "jp": "みなちゆ    ",
+      "en": "TeamHeal"
+    },
+    {
+      "index": 4,
+      "dakuten_offset": "0x4A51F",
+      "text_offset": "0x4A527",
+      "max_len": 8,
+      "jp_dakuten": "        ",
+      "jp": "みなかいゆ   ",
+      "en": "TeamMore"
+    },
+    {
+      "index": 5,
+      "dakuten_offset": "0x4A52F",
+      "text_offset": "0x4A537",
+      "max_len": 8,
+      "jp_dakuten": "  ゛     ",
+      "jp": "みなせんかい  ",
+      "en": "TeamFull"
+    },
+    {
+      "index": 6,
+      "dakuten_offset": "0x4A53F",
+      "text_offset": "0x4A547",
+      "max_len": 8,
+      "jp_dakuten": "  ゛     ",
+      "jp": "はんこん    ",
+      "en": "Revive"
+    },
+    {
+      "index": 7,
+      "dakuten_offset": "0x4A54F",
+      "text_offset": "0x4A557",
+      "max_len": 8,
+      "jp_dakuten": "゛   ゛   ",
+      "jp": "しゃはんこん  ",
+      "en": "DarkRise"
+    },
+    {
+      "index": 8,
+      "dakuten_offset": "0x4A55F",
+      "text_offset": "0x4A567",
+      "max_len": 8,
+      "jp_dakuten": "゛゛      ",
+      "jp": "けとく     ",
+      "en": "Purify"
+    },
+    {
+      "index": 9,
+      "dakuten_offset": "0x4A56F",
+      "text_offset": "0x4A577",
+      "max_len": 8,
+      "jp_dakuten": "        ",
+      "jp": "こおりとかし  ",
+      "en": "Thaw"
+    },
+    {
+      "index": 10,
+      "dakuten_offset": "0x4A57F",
+      "text_offset": "0x4A587",
+      "max_len": 8,
+      "jp_dakuten": " ゛      ",
+      "jp": "めさめ     ",
+      "en": "Awaken"
+    },
+    {
+      "index": 11,
+      "dakuten_offset": "0x4A58F",
+      "text_offset": "0x4A597",
+      "max_len": 8,
+      "jp_dakuten": "   ゛    ",
+      "jp": "あやしひ    ",
+      "en": "HexFire"
+    },
+    {
+      "index": 12,
+      "dakuten_offset": "0x4A59F",
+      "text_offset": "0x4A5A7",
+      "max_len": 8,
+      "jp_dakuten": "        ",
+      "jp": "かさいりゅう  ",
+      "en": "FireStrm"
+    },
+    {
+      "index": 13,
+      "dakuten_offset": "0x4A5AF",
+      "text_offset": "0x4A5B7",
+      "max_len": 8,
+      "jp_dakuten": "        ",
+      "jp": "しゃくねつ   ",
+      "en": "Inferno"
+    },
+    {
+      "index": 14,
+      "dakuten_offset": "0x4A5BF",
+      "text_offset": "0x4A5C7",
+      "max_len": 8,
+      "jp_dakuten": " ゛   ゜  ",
+      "jp": "はとうねっは  ",
+      "en": "HeatWave"
+    },
+    {
+      "index": 15,
+      "dakuten_offset": "0x4A5CF",
+      "text_offset": "0x4A5D7",
+      "max_len": 8,
+      "jp_dakuten": "゛ ゛     ",
+      "jp": "てんけき    ",
+      "en": "Bolt"
+    },
+    {
+      "index": 16,
+      "dakuten_offset": "0x4A5DF",
+      "text_offset": "0x4A5E7",
+      "max_len": 8,
+      "jp_dakuten": "  ゛     ",
+      "jp": "いなすま    ",
+      "en": "Thunder"
+    },
+    {
+      "index": 17,
+      "dakuten_offset": "0x4A5EF",
+      "text_offset": "0x4A5F7",
+      "max_len": 8,
+      "jp_dakuten": "    ゛   ",
+      "jp": "らいほうてん  ",
+      "en": "GigaBolt"
+    },
+    {
+      "index": 18,
+      "dakuten_offset": "0x4A5FF",
+      "text_offset": "0x4A607",
+      "max_len": 8,
+      "jp_dakuten": "゛       ",
+      "jp": "たらいあ    ",
+      "en": "Dalaia"
+    },
+    {
+      "index": 19,
+      "dakuten_offset": "0x4A60F",
+      "text_offset": "0x4A617",
+      "max_len": 8,
+      "jp_dakuten": "        ",
+      "jp": "たつまき    ",
+      "en": "Tornado"
+    },
+    {
+      "index": 20,
+      "dakuten_offset": "0x4A61F",
+      "text_offset": "0x4A627",
+      "max_len": 8,
+      "jp_dakuten": "゛       ",
+      "jp": "たいしんくう  ",
+      "en": "GrVacuum"
+    },
+    {
+      "index": 21,
+      "dakuten_offset": "0x4A62F",
+      "text_offset": "0x4A637",
+      "max_len": 8,
+      "jp_dakuten": "        ",
+      "jp": "ひょうむ    ",
+      "en": "IceMist"
+    },
+    {
+      "index": 22,
+      "dakuten_offset": "0x4A63F",
+      "text_offset": "0x4A647",
+      "max_len": 8,
+      "jp_dakuten": "゛       ",
+      "jp": "たいひょうむ  ",
+      "en": "Blizzard"
+    },
+    {
+      "index": 23,
+      "dakuten_offset": "0x4A64F",
+      "text_offset": "0x4A657",
+      "max_len": 8,
+      "jp_dakuten": "゛  ゛    ",
+      "jp": "しなりたん   ",
+      "en": "Tremor"
+    },
+    {
+      "index": 24,
+      "dakuten_offset": "0x4A65F",
+      "text_offset": "0x4A667",
+      "max_len": 8,
+      "jp_dakuten": "   ゛゛   ",
+      "jp": "やみとひたん  ",
+      "en": "DarkShot"
+    },
+    {
+      "index": 25,
+      "dakuten_offset": "0x4A66F",
+      "text_offset": "0x4A677",
+      "max_len": 8,
+      "jp_dakuten": "        ",
+      "jp": "めつれつ    ",
+      "en": "Oblivion"
+    },
+    {
+      "index": 26,
+      "dakuten_offset": "0x4A67F",
+      "text_offset": "0x4A687",
+      "max_len": 8,
+      "jp_dakuten": "        ",
+      "jp": "ゆめさそい   ",
+      "en": "Lullaby"
+    },
+    {
+      "index": 27,
+      "dakuten_offset": "0x4A68F",
+      "text_offset": "0x4A697",
+      "max_len": 8,
+      "jp_dakuten": "        ",
+      "jp": "ゆめおとし   ",
+      "en": "DeepSlp"
+    },
+    {
+      "index": 28,
+      "dakuten_offset": "0x4A69F",
+      "text_offset": "0x4A6A7",
+      "max_len": 8,
+      "jp_dakuten": "        ",
+      "jp": "たいきょ    ",
+      "en": "Banish"
+    },
+    {
+      "index": 29,
+      "dakuten_offset": "0x4A6AF",
+      "text_offset": "0x4A6B7",
+      "max_len": 8,
+      "jp_dakuten": "゛       ",
+      "jp": "たつりょく   ",
+      "en": "Weaken"
+    },
+    {
+      "index": 30,
+      "dakuten_offset": "0x4A6BF",
+      "text_offset": "0x4A6C7",
+      "max_len": 8,
+      "jp_dakuten": "        ",
+      "jp": "あしつかみ   ",
+      "en": "Snare"
+    },
+    {
+      "index": 31,
+      "dakuten_offset": "0x4A6CF",
+      "text_offset": "0x4A6D7",
+      "max_len": 8,
+      "jp_dakuten": "゛ ゛ ゛   ",
+      "jp": "ほうくはすし  ",
+      "en": "StripArm"
+    },
+    {
+      "index": 32,
+      "dakuten_offset": "0x4A6DF",
+      "text_offset": "0x4A6E7",
+      "max_len": 8,
+      "jp_dakuten": "        ",
+      "jp": "かいりき    ",
+      "en": "Might"
+    },
+    {
+      "index": 33,
+      "dakuten_offset": "0x4A6EF",
+      "text_offset": "0x4A6F7",
+      "max_len": 8,
+      "jp_dakuten": "        ",
+      "jp": "みなかいりき  ",
+      "en": "AllMight"
+    },
+    {
+      "index": 34,
+      "dakuten_offset": "0x4A6FF",
+      "text_offset": "0x4A707",
+      "max_len": 8,
+      "jp_dakuten": "        ",
+      "jp": "しゅんそく   ",
+      "en": "Haste"
+    },
+    {
+      "index": 35,
+      "dakuten_offset": "0x4A70F",
+      "text_offset": "0x4A717",
+      "max_len": 8,
+      "jp_dakuten": "  ゛     ",
+      "jp": "まかかみ    ",
+      "en": "Reflect"
+    },
+    {
+      "index": 36,
+      "dakuten_offset": "0x4A71F",
+      "text_offset": "0x4A727",
+      "max_len": 8,
+      "jp_dakuten": "゛       ",
+      "jp": "ほうへき    ",
+      "en": "Barrier"
+    },
+    {
+      "index": 37,
+      "dakuten_offset": "0x4A72F",
+      "text_offset": "0x4A737",
+      "max_len": 8,
+      "jp_dakuten": "        ",
+      "jp": "かいろうへき  ",
+      "en": "MegaBarr"
+    },
+    {
+      "index": 38,
+      "dakuten_offset": "0x4A73F",
+      "text_offset": "0x4A747",
+      "max_len": 8,
+      "jp_dakuten": "    ゛   ",
+      "jp": "まもりかせ   ",
+      "en": "WardWind"
+    },
+    {
+      "index": 39,
+      "dakuten_offset": "0x4A74F",
+      "text_offset": "0x4A757",
+      "max_len": 8,
+      "jp_dakuten": "        ",
+      "jp": "おせおせ    ",
+      "en": "Rally"
+    },
+    {
+      "index": 40,
+      "dakuten_offset": "0x4A75F",
+      "text_offset": "0x4A767",
+      "max_len": 8,
+      "jp_dakuten": "   ゛    ",
+      "jp": "まふうし    ",
+      "en": "Silence"
+    },
+    {
+      "index": 41,
+      "dakuten_offset": "0x4A76F",
+      "text_offset": "0x4A777",
+      "max_len": 8,
+      "jp_dakuten": " ゛ ゛    ",
+      "jp": "まとうかん   ",
+      "en": "Scan"
+    },
+    {
+      "index": 42,
+      "dakuten_offset": "0x4A77F",
+      "text_offset": "0x4A787",
+      "max_len": 8,
+      "jp_dakuten": " ゛      ",
+      "jp": "めくり     ",
+      "en": "Warp"
+    },
+    {
+      "index": 43,
+      "dakuten_offset": "0x4A78F",
+      "text_offset": "0x4A797",
+      "max_len": 8,
+      "jp_dakuten": "        ",
+      "jp": "みこのちから  ",
+      "en": "MdnPower"
+    },
+    {
+      "index": 44,
+      "dakuten_offset": "0x4A79F",
+      "text_offset": "0x4A7A7",
+      "max_len": 8,
+      "jp_dakuten": "        ",
+      "jp": "ねむり     ",
+      "en": "Sleep"
+    },
+    {
+      "index": 45,
+      "dakuten_offset": "0x4A7AF",
+      "text_offset": "0x4A7B7",
+      "max_len": 8,
+      "jp_dakuten": " ゛      ",
+      "jp": "きせつ     ",
+      "en": "Faint"
+    },
+    {
+      "index": 46,
+      "dakuten_offset": "0x4A7BF",
+      "text_offset": "0x4A7C7",
+      "max_len": 8,
+      "jp_dakuten": "        ",
+      "jp": "くるい     ",
+      "en": "Confuse"
+    },
+    {
+      "index": 47,
+      "dakuten_offset": "0x4A7CF",
+      "text_offset": "0x4A7D7",
+      "max_len": 8,
+      "jp_dakuten": " ゛      ",
+      "jp": "こひと     ",
+      "en": "Mini"
+    },
+    {
+      "index": 48,
+      "dakuten_offset": "0x4A7DF",
+      "text_offset": "0x4A7E7",
+      "max_len": 8,
+      "jp_dakuten": "        ",
+      "jp": "ねむけ     ",
+      "en": "Drowsy"
+    },
+    {
+      "index": 49,
+      "dakuten_offset": "0x4A7EF",
+      "text_offset": "0x4A7F7",
+      "max_len": 8,
+      "jp_dakuten": "        ",
+      "jp": "えっち     ",
+      "en": "Charm"
+    },
+    {
+      "index": 50,
+      "dakuten_offset": "0x4A7FF",
+      "text_offset": "0x4A807",
+      "max_len": 8,
+      "jp_dakuten": " ゛      ",
+      "jp": "しひれ     ",
+      "en": "Paralyz"
+    },
+    {
+      "index": 51,
+      "dakuten_offset": "0x4A80F",
+      "text_offset": "0x4A817",
+      "max_len": 8,
+      "jp_dakuten": "        ",
+      "jp": "まよい     ",
+      "en": "Doubt"
+    },
+    {
+      "index": 52,
+      "dakuten_offset": "0x4A81F",
+      "text_offset": "0x4A827",
+      "max_len": 8,
+      "jp_dakuten": " ゛      ",
+      "jp": "しほう     ",
+      "en": "Death"
+    },
+    {
+      "index": 53,
+      "dakuten_offset": "0x4A82F",
+      "text_offset": "0x4A837",
+      "max_len": 8,
+      "jp_dakuten": "        ",
+      "jp": "せきか     ",
+      "en": "Stone"
+    },
+    {
+      "index": 54,
+      "dakuten_offset": "0x4A83F",
+      "text_offset": "0x4A847",
+      "max_len": 8,
+      "jp_dakuten": "        ",
+      "jp": "こおり     ",
+      "en": "Frozen"
+    },
+    {
+      "index": 55,
+      "dakuten_offset": "0x4A84F",
+      "text_offset": "0x4A857",
+      "max_len": 8,
+      "jp_dakuten": "        ",
+      "jp": "のろい     ",
+      "en": "Curse"
+    },
+    {
+      "index": 56,
+      "dakuten_offset": "0x4A85F",
+      "text_offset": "0x4A867",
+      "max_len": 8,
+      "jp_dakuten": "゛       ",
+      "jp": "とく      ",
+      "en": "Poison"
+    }
+  ],
+  "locations": [
+    {
+      "offset": "0x4BF52",
+      "max_len": 8,
+      "jp": "ハウァリスしんち",
+      "en": "Bav.Camp"
+    },
+    {
+      "offset": "0x4BF62",
+      "max_len": 8,
+      "jp": "マイヨールしんち",
+      "en": "Maj.Camp"
+    },
+    {
+      "offset": "0x4BF72",
+      "max_len": 7,
+      "jp": "ファナのいすみ",
+      "en": "FanaSpr"
+    },
+    {
+      "offset": "0x4BF7C",
+      "max_len": 8,
+      "jp": "マイヨールテント",
+      "en": "Maj.Tent"
+    },
+    {
+      "offset": "0x4BF87",
+      "max_len": 3,
+      "jp": "ぶきや",
+      "en": "Wpn"
+    },
+    {
+      "offset": "0x4BF8D",
+      "max_len": 4,
+      "jp": "ぼうぐや",
+      "en": "Armr"
+    },
+    {
+      "offset": "0x4BF94",
+      "max_len": 4,
+      "jp": "どうぐや",
+      "en": "Item"
+    },
+    {
+      "offset": "0x4BF9B",
+      "max_len": 4,
+      "jp": "しんでん",
+      "en": "Tmpl"
+    },
+    {
+      "offset": "0x4BFA2",
+      "max_len": 3,
+      "jp": "しちや",
+      "en": "Pwn"
+    },
+    {
+      "offset": "0x4BFAD",
+      "max_len": 8,
+      "jp": "ハウァリスしんち",
+      "en": "Bav.Camp"
+    },
+    {
+      "offset": "0x4BFBD",
+      "max_len": 8,
+      "jp": "ハウァリスしんち",
+      "en": "Bav.Camp"
+    },
+    {
+      "offset": "0x4BFCD",
+      "max_len": 8,
+      "jp": "ハウァリスしんち",
+      "en": "Bav.Camp"
+    },
+    {
+      "offset": "0x4BFD8",
+      "max_len": 5,
+      "jp": "とう 1F",
+      "en": "Twr1F"
+    },
+    {
+      "offset": "0x4BFE0",
+      "max_len": 5,
+      "jp": "とう 2F",
+      "en": "Twr2F"
+    },
+    {
+      "offset": "0x4BFEF",
+      "max_len": 12,
+      "jp": "カウァナーしんてん B1",
+      "en": "Gavana T. B1"
+    },
+    {
+      "offset": "0x4C005",
+      "max_len": 12,
+      "jp": "カウァナーしんてん 3F",
+      "en": "Gavana T. 3F"
+    },
+    {
+      "offset": "0x4C01B",
+      "max_len": 12,
+      "jp": "カウァナーしんてん 2F",
+      "en": "Gavana T. 2F"
+    },
+    {
+      "offset": "0x4C031",
+      "max_len": 12,
+      "jp": "カウァナーしんてん 1F",
+      "en": "Gavana T. 1F"
+    },
+    {
+      "offset": "0x4C047",
+      "max_len": 9,
+      "jp": "カウァナーしんてん",
+      "en": "Gavana T."
+    },
+    {
+      "offset": "0x4C053",
+      "max_len": 3,
+      "jp": "みんか",
+      "en": "Hse"
+    },
+    {
+      "offset": "0x4C05B",
+      "max_len": 12,
+      "jp": "すいくうのはいきょ B1",
+      "en": "Aqua Ruin B1"
+    },
+    {
+      "offset": "0x4C06C",
+      "max_len": 12,
+      "jp": "すいくうのはいきょ 2F",
+      "en": "Aqua Ruin 2F"
+    },
+    {
+      "offset": "0x4C07D",
+      "max_len": 12,
+      "jp": "すいくうのはいきょ 1F",
+      "en": "Aqua Ruin 1F"
+    },
+    {
+      "offset": "0x4C08E",
+      "max_len": 12,
+      "jp": "すいくうのはいきょ 1F",
+      "en": "Aqua Ruin 1F"
+    },
+    {
+      "offset": "0x4C09F",
+      "max_len": 9,
+      "jp": "すいくうのはいきょ",
+      "en": "Aqua Ruin"
+    },
+    {
+      "offset": "0x4C0AB",
+      "max_len": 6,
+      "jp": "ルルアのもり",
+      "en": "Lulua"
+    },
+    {
+      "offset": "0x4C0BB",
+      "max_len": 12,
+      "jp": "カウァナーしんてん B2",
+      "en": "Gavana T. B2"
+    },
+    {
+      "offset": "0x4C0CA",
+      "max_len": 6,
+      "jp": "にしファーン",
+      "en": "W.Farn"
+    },
+    {
+      "offset": "0x4C0D4",
+      "max_len": 3,
+      "jp": "エトナ",
+      "en": "Edn"
+    },
+    {
+      "offset": "0x4C0DA",
+      "max_len": 5,
+      "jp": "カーティア",
+      "en": "Katia"
+    },
+    {
+      "offset": "0x4C0E2",
+      "max_len": 4,
+      "jp": "エウレス",
+      "en": "Euls"
+    },
+    {
+      "offset": "0x4C0E9",
+      "max_len": 3,
+      "jp": "ヨーレ",
+      "en": "Yol"
+    },
+    {
+      "offset": "0x4C0F2",
+      "max_len": 4,
+      "jp": "リコルト",
+      "en": "Rico"
+    },
+    {
+      "offset": "0x4C100",
+      "max_len": 12,
+      "jp": "カウァナーしんてん 1F",
+      "en": "Gavana T. 1F"
+    },
+    {
+      "offset": "0x4C116",
+      "max_len": 12,
+      "jp": "カウァナーしんてん 2F",
+      "en": "Gavana T. 2F"
+    },
+    {
+      "offset": "0x4C12C",
+      "max_len": 12,
+      "jp": "カウァナーしんてん B1",
+      "en": "Gavana T. B1"
+    },
+    {
+      "offset": "0x4C13B",
+      "max_len": 8,
+      "jp": "まほういん 1F",
+      "en": "MageAc1F"
+    },
+    {
+      "offset": "0x4C146",
+      "max_len": 8,
+      "jp": "まほういん 2F",
+      "en": "MageAc2F"
+    },
+    {
+      "offset": "0x4C151",
+      "max_len": 9,
+      "jp": "エドナのとう 1F",
+      "en": "EdnaTwr1F"
+    },
+    {
+      "offset": "0x4C15D",
+      "max_len": 9,
+      "jp": "エドナのとう 2F",
+      "en": "EdnaTwr2F"
+    },
+    {
+      "offset": "0x4C169",
+      "max_len": 9,
+      "jp": "エドナのとう 3F",
+      "en": "EdnaTwr3F"
+    },
+    {
+      "offset": "0x4C175",
+      "max_len": 9,
+      "jp": "エドナのとう 4F",
+      "en": "EdnaTwr4F"
+    },
+    {
+      "offset": "0x4C184",
+      "max_len": 12,
+      "jp": "クランテのはいきょ 1F",
+      "en": "GrandRuin 1F"
+    },
+    {
+      "offset": "0x4C196",
+      "max_len": 12,
+      "jp": "クランテのはいきょ B1",
+      "en": "GrandRuin B1"
+    },
+    {
+      "offset": "0x4C1A8",
+      "max_len": 12,
+      "jp": "クランテのはいきょ B2",
+      "en": "GrandRuin B2"
+    },
+    {
+      "offset": "0x4C1BA",
+      "max_len": 12,
+      "jp": "クランテのはいきょ B3",
+      "en": "GrandRuin B3"
+    },
+    {
+      "offset": "0x4C1D0",
+      "max_len": 12,
+      "jp": "たいようのしんてん 1F",
+      "en": "SunTemple 1F"
+    },
+    {
+      "offset": "0x4C1E6",
+      "max_len": 12,
+      "jp": "たいようのしんてん 2F",
+      "en": "SunTemple 2F"
+    },
+    {
+      "offset": "0x4C1F5",
+      "max_len": 11,
+      "jp": "たからのどうくつ 1F",
+      "en": "TrsrCave 1F"
+    },
+    {
+      "offset": "0x4C203",
+      "max_len": 11,
+      "jp": "たからのどうくつ B1",
+      "en": "TrsrCave B1"
+    },
+    {
+      "offset": "0x4C211",
+      "max_len": 11,
+      "jp": "たからのどうくつ B2",
+      "en": "TrsrCave B2"
+    },
+    {
+      "offset": "0x4C21F",
+      "max_len": 11,
+      "jp": "たからのどうくつ B3",
+      "en": "TrsrCave B3"
+    },
+    {
+      "offset": "0x4C22D",
+      "max_len": 11,
+      "jp": "たからのどうくつ B5",
+      "en": "TrsrCave B5"
+    },
+    {
+      "offset": "0x4C23B",
+      "max_len": 11,
+      "jp": "たからのどうくつ B4",
+      "en": "TrsrCave B4"
+    },
+    {
+      "offset": "0x4C24B",
+      "max_len": 9,
+      "jp": "はくふつかん 1F",
+      "en": "Museum 1F"
+    },
+    {
+      "offset": "0x4C259",
+      "max_len": 9,
+      "jp": "はくふつかん 2F",
+      "en": "Museum 2F"
+    },
+    {
+      "offset": "0x4C267",
+      "max_len": 9,
+      "jp": "はくふつかん 3F",
+      "en": "Museum 3F"
+    },
+    {
+      "offset": "0x4C273",
+      "max_len": 6,
+      "jp": "レミタのいえ",
+      "en": "RemHse"
+    },
+    {
+      "offset": "0x4C27C",
+      "max_len": 7,
+      "jp": "いこいのやどや",
+      "en": "RestInn"
+    },
+    {
+      "offset": "0x4C286",
+      "max_len": 3,
+      "jp": "ぶきや",
+      "en": "Wpn"
+    },
+    {
+      "offset": "0x4C28C",
+      "max_len": 4,
+      "jp": "どうぐや",
+      "en": "Item"
+    },
+    {
+      "offset": "0x4C293",
+      "max_len": 3,
+      "jp": "みんか",
+      "en": "Hse"
+    },
+    {
+      "offset": "0x4C299",
+      "max_len": 4,
+      "jp": "ぼうぐや",
+      "en": "Armr"
+    },
+    {
+      "offset": "0x4C2A0",
+      "max_len": 4,
+      "jp": "しんでん",
+      "en": "Tmpl"
+    },
+    {
+      "offset": "0x4C2A7",
+      "max_len": 3,
+      "jp": "しちや",
+      "en": "Pwn"
+    },
+    {
+      "offset": "0x4C2AD",
+      "max_len": 4,
+      "jp": "しんでん",
+      "en": "Tmpl"
+    },
+    {
+      "offset": "0x4C2B4",
+      "max_len": 3,
+      "jp": "しちや",
+      "en": "Pwn"
+    },
+    {
+      "offset": "0x4C2BA",
+      "max_len": 3,
+      "jp": "みんか",
+      "en": "Hse"
+    },
+    {
+      "offset": "0x4C2C0",
+      "max_len": 3,
+      "jp": "ぶきや",
+      "en": "Wpn"
+    },
+    {
+      "offset": "0x4C2C6",
+      "max_len": 4,
+      "jp": "ぼうぐや",
+      "en": "Armr"
+    },
+    {
+      "offset": "0x4C2CD",
+      "max_len": 4,
+      "jp": "どうぐや",
+      "en": "Item"
+    },
+    {
+      "offset": "0x4C2D4",
+      "max_len": 7,
+      "jp": "いこいのやどや",
+      "en": "RestInn"
+    },
+    {
+      "offset": "0x4C2DE",
+      "max_len": 3,
+      "jp": "しちや",
+      "en": "Pwn"
+    },
+    {
+      "offset": "0x4C2E4",
+      "max_len": 4,
+      "jp": "しんでん",
+      "en": "Tmpl"
+    },
+    {
+      "offset": "0x4C2EB",
+      "max_len": 10,
+      "jp": "ルトファのいえ 2F",
+      "en": "Rudofa 2F"
+    },
+    {
+      "offset": "0x4C2F8",
+      "max_len": 10,
+      "jp": "ルトファのいえ 1F",
+      "en": "Rudofa 1F"
+    },
+    {
+      "offset": "0x4C305",
+      "max_len": 12,
+      "jp": "くらやみのどうくつ 1F",
+      "en": "Dark Cave 1F"
+    },
+    {
+      "offset": "0x4C314",
+      "max_len": 12,
+      "jp": "くらやみのどうくつ B1",
+      "en": "Dark Cave B1"
+    },
+    {
+      "offset": "0x4C323",
+      "max_len": 12,
+      "jp": "くらやみのどうくつ B2",
+      "en": "Dark Cave B2"
+    },
+    {
+      "offset": "0x4C332",
+      "max_len": 12,
+      "jp": "くらやみのどうくつ B3",
+      "en": "Dark Cave B3"
+    },
+    {
+      "offset": "0x4C341",
+      "max_len": 9,
+      "jp": "みはりのとう 1F",
+      "en": "WtchTwr1F"
+    },
+    {
+      "offset": "0x4C350",
+      "max_len": 9,
+      "jp": "とうぎしょう B1",
+      "en": "Arena B1"
+    },
+    {
+      "offset": "0x4C363",
+      "max_len": 12,
+      "jp": "カウァナーしんてん 2F",
+      "en": "Gavana T. 2F"
+    },
+    {
+      "offset": "0x4C379",
+      "max_len": 12,
+      "jp": "カウァナーしんてん 1F",
+      "en": "Gavana T. 1F"
+    },
+    {
+      "offset": "0x4C38F",
+      "max_len": 12,
+      "jp": "カウァナーしんてん B1",
+      "en": "Gavana T. B1"
+    },
+    {
+      "offset": "0x4C39E",
+      "max_len": 7,
+      "jp": "いこいこやどや",
+      "en": "RestInn"
+    },
+    {
+      "offset": "0x4C3A8",
+      "max_len": 4,
+      "jp": "どうぐや",
+      "en": "Item"
+    },
+    {
+      "offset": "0x4C3AF",
+      "max_len": 3,
+      "jp": "みんか",
+      "en": "Hse"
+    },
+    {
+      "offset": "0x4C3B5",
+      "max_len": 7,
+      "jp": "いこいのやどや",
+      "en": "RestInn"
+    },
+    {
+      "offset": "0x4C3BF",
+      "max_len": 4,
+      "jp": "しんでん",
+      "en": "Tmpl"
+    },
+    {
+      "offset": "0x4C3C6",
+      "max_len": 3,
+      "jp": "しちや",
+      "en": "Pwn"
+    },
+    {
+      "offset": "0x4C3CC",
+      "max_len": 6,
+      "jp": "ティノのいえ",
+      "en": "DinoHs"
+    },
+    {
+      "offset": "0x4C3D5",
+      "max_len": 6,
+      "jp": "ちかいりぐち",
+      "en": "SubEnt"
+    },
+    {
+      "offset": "0x4C3DE",
+      "max_len": 7,
+      "jp": "いこいのやどや",
+      "en": "RestInn"
+    },
+    {
+      "offset": "0x4C3E8",
+      "max_len": 3,
+      "jp": "ぶきや",
+      "en": "Wpn"
+    },
+    {
+      "offset": "0x4C3EE",
+      "max_len": 4,
+      "jp": "どうぐや",
+      "en": "Item"
+    },
+    {
+      "offset": "0x4C3F5",
+      "max_len": 4,
+      "jp": "ぼうぐや",
+      "en": "Armr"
+    },
+    {
+      "offset": "0x4C3FC",
+      "max_len": 4,
+      "jp": "しんでん",
+      "en": "Tmpl"
+    },
+    {
+      "offset": "0x4C403",
+      "max_len": 3,
+      "jp": "しちや",
+      "en": "Pwn"
+    },
+    {
+      "offset": "0x4C40F",
+      "max_len": 11,
+      "jp": "しどうはんはいセンター",
+      "en": "Auto Market"
+    },
+    {
+      "offset": "0x4C425",
+      "max_len": 13,
+      "jp": "コルターンしん しゅうきょ",
+      "en": "Coldan Res."
+    },
+    {
+      "offset": "0x4C43C",
+      "max_len": 11,
+      "jp": "ロホット せいきょしつ",
+      "en": "Robot Ctrl"
+    },
+    {
+      "offset": "0x4C454",
+      "max_len": 13,
+      "jp": "ロホットせいさんこうしょう",
+      "en": "Robot Factory"
+    },
+    {
+      "offset": "0x4C464",
+      "max_len": 7,
+      "jp": "へいさエリア ",
+      "en": "Sealed "
+    },
+    {
+      "offset": "0x4C46C",
+      "max_len": 6,
+      "jp": "てんそうしつ",
+      "en": "WarpRm"
+    },
+    {
+      "offset": "0x4C475",
+      "max_len": 5,
+      "jp": "ミニエドナ",
+      "en": "MEdna"
+    },
+    {
+      "offset": "0x4C47D",
+      "max_len": 6,
+      "jp": "ミニエウレス",
+      "en": "MEules"
+    },
+    {
+      "offset": "0x4C486",
+      "max_len": 11,
+      "jp": "れきし きろくセンター",
+      "en": "HistArchive"
+    },
+    {
+      "offset": "0x4C494",
+      "max_len": 10,
+      "jp": "ゆうえんち いりぐち",
+      "en": "Park Entry"
+    },
+    {
+      "offset": "0x4C4A6",
+      "max_len": 8,
+      "jp": "はっちゃくしょう",
+      "en": "Spaceprt"
+    },
+    {
+      "offset": "0x4C4B1",
+      "max_len": 13,
+      "jp": "ちゅうおうせいぎょしつ1B",
+      "en": "Cent.Ctrl B1"
+    },
+    {
+      "offset": "0x4C4C1",
+      "max_len": 13,
+      "jp": "ちゅうおうせいぎょしつ2B",
+      "en": "Cent.Ctrl B2"
+    },
+    {
+      "offset": "0x4C4D1",
+      "max_len": 13,
+      "jp": "ちゅうおうせいぎょしつ3B",
+      "en": "Cent.Ctrl B3"
+    },
+    {
+      "offset": "0x4C4EA",
+      "max_len": 11,
+      "jp": "リコルト ちかいりくち",
+      "en": "Rico SubEnt"
+    },
+    {
+      "offset": "0x4C501",
+      "max_len": 11,
+      "jp": "リコルト ちかいりくち",
+      "en": "Rico SubEnt"
+    },
+    {
+      "offset": "0x4C50F",
+      "max_len": 7,
+      "jp": "エドナ みんか",
+      "en": "EdnaHse"
+    },
+    {
+      "offset": "0x4C519",
+      "max_len": 3,
+      "jp": "みんか",
+      "en": "Hse"
+    },
+    {
+      "offset": "0x4C51F",
+      "max_len": 8,
+      "jp": "エウレス みんか",
+      "en": "EulesHse"
+    },
+    {
+      "offset": "0x4C52F",
+      "max_len": 8,
+      "jp": "ミニとうきしょう",
+      "en": "M.Arena"
+    }
+  ],
+  "field_messages": [
+    {
+      "offset": "0x531D0",
+      "max_len": 6,
+      "jp": "すりこんだ。",
+      "en": "Rubbed"
+    },
+    {
+      "offset": "0x531D9",
+      "max_len": 4,
+      "jp": "のんだ。",
+      "en": "Drnk"
+    },
+    {
+      "offset": "0x531E0",
+      "max_len": 4,
+      "jp": "かけた。",
+      "en": "Pour"
+    },
+    {
+      "offset": "0x531E7",
+      "max_len": 5,
+      "jp": "つかった。",
+      "en": "Used."
+    },
+    {
+      "offset": "0x531EF",
+      "max_len": 4,
+      "jp": "おいた。",
+      "en": "Set."
+    },
+    {
+      "offset": "0x531F6",
+      "max_len": 5,
+      "jp": "かなでた。",
+      "en": "Play."
+    },
+    {
+      "offset": "0x531FE",
+      "max_len": 4,
+      "jp": "なげた。",
+      "en": "Toss"
+    },
+    {
+      "offset": "0x53205",
+      "max_len": 6,
+      "jp": "はらまいた。",
+      "en": "Scattr"
+    },
+    {
+      "offset": "0x5320F",
+      "max_len": 4,
+      "jp": "たへた。",
+      "en": "Ate."
+    },
+    {
+      "offset": "0x53217",
+      "max_len": 8,
+      "jp": "いしりまわした。",
+      "en": "Tinkered"
+    },
+    {
+      "offset": "0x53222",
+      "max_len": 6,
+      "jp": "つかえない。",
+      "en": "No use"
+    },
+    {
+      "offset": "0x5322D",
+      "max_len": 6,
+      "jp": "そうひした。",
+      "en": "Equip."
+    },
+    {
+      "offset": "0x53239",
+      "max_len": 7,
+      "jp": "そうひてきない",
+      "en": "No Eqp."
+    },
+    {
+      "offset": "0x53244",
+      "max_len": 5,
+      "jp": "はすせない",
+      "en": "Fixed"
+    },
+    {
+      "offset": "0x532CA",
+      "max_len": 16,
+      "jp": "しかし なにも おこらなかった。",
+      "en": "Nothing happened"
+    },
+    {
+      "offset": "0x532DD",
+      "max_len": 9,
+      "jp": "は くすぐったくて",
+      "en": " squirmed"
+    },
+    {
+      "offset": "0x532EA",
+      "max_len": 5,
+      "jp": "もかいた!",
+      "en": "hard!"
+    },
+    {
+      "offset": "0x532F2",
+      "max_len": 18,
+      "jp": "しかし こんな まぶしいところへは ",
+      "en": "Too bright here..."
+    },
+    {
+      "offset": "0x53307",
+      "max_len": 13,
+      "jp": "は きてくれなかった………",
+      "en": " didn't come."
+    },
+    {
+      "offset": "0x53317",
+      "max_len": 12,
+      "jp": "しかし こんなところへは",
+      "en": "Too cramped!"
+    },
+    {
+      "offset": "0x5332B",
+      "max_len": 19,
+      "jp": "スカイトラコンは はいれなかった………",
+      "en": "SkyDragon can't fit"
+    },
+    {
+      "offset": "0x53341",
+      "max_len": 19,
+      "jp": "しかし だれも きてくれなかった………",
+      "en": "But nobody came..."
+    },
+    {
+      "offset": "0x53358",
+      "max_len": 9,
+      "jp": "は くすぐったくて",
+      "en": " squirmed"
+    },
+    {
+      "offset": "0x53365",
+      "max_len": 5,
+      "jp": "もかいた!",
+      "en": "hard!"
+    },
+    {
+      "offset": "0x53373",
+      "max_len": 12,
+      "jp": "の めつきか かわった!",
+      "en": "'s eyes lit!"
+    },
+    {
+      "offset": "0x53384",
+      "max_len": 14,
+      "jp": "はつすると たいへんなので ",
+      "en": "Might explode!"
+    },
+    {
+      "offset": "0x53396",
+      "max_len": 11,
+      "jp": "いしくるのは やめた。",
+      "en": "Left it be."
+    },
+    {
+      "offset": "0x533A4",
+      "max_len": 12,
+      "jp": "は あまりの きれいさに",
+      "en": " was stunned"
+    },
+    {
+      "offset": "0x533B3",
+      "max_len": 6,
+      "jp": "うっとりした",
+      "en": "by it!"
+    },
+    {
+      "offset": "0x533BE",
+      "max_len": 11,
+      "jp": "なにか かいてあるのか",
+      "en": "Can't read "
+    },
+    {
+      "offset": "0x533CE",
+      "max_len": 13,
+      "jp": "さっはり わからない………",
+      "en": "these words.."
+    },
+    {
+      "offset": "0x533DE",
+      "max_len": 15,
+      "jp": "ぼうはつすると たいへんなので",
+      "en": "Might explode! "
+    },
+    {
+      "offset": "0x533F1",
+      "max_len": 11,
+      "jp": "いしくるのは やめた。",
+      "en": "Left it be."
+    },
+    {
+      "offset": "0x53403",
+      "max_len": 12,
+      "jp": "のHPか かいふくした!",
+      "en": "'s HP healed"
+    },
+    {
+      "offset": "0x53416",
+      "max_len": 12,
+      "jp": "のMPか かいふくした!",
+      "en": "'s MP healed"
+    },
+    {
+      "offset": "0x5342B",
+      "max_len": 14,
+      "jp": "のスタミナか かいふくした!",
+      "en": "'s Sta healed!"
+    },
+    {
+      "offset": "0x53446",
+      "max_len": 11,
+      "jp": "Pは たっふりあるので",
+      "en": "HP is full!"
+    },
+    {
+      "offset": "0x53454",
+      "max_len": 12,
+      "jp": "つかうのを とりやめた。",
+      "en": "Didn't use. "
+    },
+    {
+      "offset": "0x5346D",
+      "max_len": 11,
+      "jp": "Pは たっふりあるので",
+      "en": "MP is full!"
+    },
+    {
+      "offset": "0x5347B",
+      "max_len": 12,
+      "jp": "つかうのを とりやめた。",
+      "en": "Didn't use. "
+    },
+    {
+      "offset": "0x53494",
+      "max_len": 13,
+      "jp": "タミナは ×っふりあるので",
+      "en": "Stamina full!"
+    },
+    {
+      "offset": "0x534A4",
+      "max_len": 12,
+      "jp": "つかうのを とりやめた。",
+      "en": "Didn't use. "
+    },
+    {
+      "offset": "0x534B4",
+      "max_len": 10,
+      "jp": "には きかなかった。",
+      "en": " resisted!"
+    },
+    {
+      "offset": "0x534CA",
+      "max_len": 14,
+      "jp": "の HPーMAXか ふえた!",
+      "en": "'s MaxHP rose!"
+    },
+    {
+      "offset": "0x534E4",
+      "max_len": 14,
+      "jp": "の MPーMAXか ふえた!",
+      "en": "'s MaxMP rose!"
+    },
+    {
+      "offset": "0x534F6",
+      "max_len": 9,
+      "jp": "は つよくなった!",
+      "en": " stronger"
+    },
+    {
+      "offset": "0x53508",
+      "max_len": 14,
+      "jp": "は まもりか かたくなった!",
+      "en": "'s Def grew!  "
+    },
+    {
+      "offset": "0x5351D",
+      "max_len": 10,
+      "jp": "は すはやくなった!",
+      "en": "'s Spd up!"
+    },
+    {
+      "offset": "0x5352B",
+      "max_len": 10,
+      "jp": "は かわいくなった!",
+      "en": " got cute!"
+    },
+    {
+      "offset": "0x5353D",
+      "max_len": 10,
+      "jp": "うんか よくなった!",
+      "en": "Luck rose!"
+    },
+    {
+      "offset": "0x5354B",
+      "max_len": 9,
+      "jp": "は よわくなった!",
+      "en": " weakened"
+    },
+    {
+      "offset": "0x5355D",
+      "max_len": 13,
+      "jp": "はまもりか かすくなった!",
+      "en": "'s Def fell! "
+    },
+    {
+      "offset": "0x53574",
+      "max_len": 12,
+      "jp": "は うこきか にぶった!",
+      "en": " slowed down"
+    },
+    {
+      "offset": "0x53588",
+      "max_len": 12,
+      "jp": "は うんか よくなった!",
+      "en": "'s Luck up! "
+    },
+    {
+      "offset": "0x53597",
+      "max_len": 6,
+      "jp": "を すてた。",
+      "en": "Tossed"
+    },
+    {
+      "offset": "0x535A0",
+      "max_len": 10,
+      "jp": "を ぜんぶ すてた。",
+      "en": "Tossed all"
+    },
+    {
+      "offset": "0x535AD",
+      "max_len": 9,
+      "jp": "は もったいなくて",
+      "en": "Too good "
+    },
+    {
+      "offset": "0x535BE",
+      "max_len": 12,
+      "jp": "すてることか できない。",
+      "en": "to discard!"
+    },
+    {
+      "offset": "0x535CD",
+      "max_len": 16,
+      "jp": "ほぼ MAXまで かいふくした!",
+      "en": "Healed near MAX!"
+    },
+    {
+      "offset": "0x535E0",
+      "max_len": 14,
+      "jp": "もっと かいふくさせますか?",
+      "en": "Keep healing? "
+    },
+    {
+      "offset": "0x535F1",
+      "max_len": 14,
+      "jp": "もっと かいふくさせますか?",
+      "en": "Keep healing? "
+    },
+    {
+      "offset": "0x53611",
+      "max_len": 16,
+      "jp": "かいふくするひつようかないようた",
+      "en": "Already healthy!"
+    },
+    {
+      "offset": "0x53624",
+      "max_len": 13,
+      "jp": "かいふくまほうを しらない",
+      "en": "No Heal spell"
+    },
+    {
+      "offset": "0x53636",
+      "max_len": 8,
+      "jp": "MPか たりない",
+      "en": "Need MP!"
+    },
+    {
+      "offset": "0x5364C",
+      "max_len": 15,
+      "jp": "まほうを つかえるひとかいない",
+      "en": "No magic users!"
+    },
+    {
+      "offset": "0x53663",
+      "max_len": 9,
+      "jp": "きすぐすりか ない",
+      "en": "No Herbs!"
+    },
+    {
+      "offset": "0x53674",
+      "max_len": 12,
+      "jp": "きすぐすりか なくなった",
+      "en": "Out of Herbs"
+    },
+    {
+      "offset": "0x53684",
+      "max_len": 15,
+      "jp": "きすぐすりを わけあたえている",
+      "en": "Sharing Herbs.."
+    },
+    {
+      "offset": "0x536A2",
+      "max_len": 20,
+      "jp": "ここては ハントフリッシは つかえない。",
+      "en": "Bridge won't work..."
+    }
+  ]
+}

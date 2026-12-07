@@ -1,0 +1,33 @@
+# Never commit original or patched ROMs, saves, or savestates!
+rom/
+*.sfc
+*.smc
+*.fig
+*.swc
+*.srm
+*.sav
+*.state
+*.state*
+
+# Exclude original Japanese script/table dumps extracted from the ROM
+script/*_jp.json
+script/dump_*.txt
+
+# Exclude generated build artifacts (distribute .bps via GitHub Releases instead)
+build/*.sfc
+build/*.bps
+
+# Exclude local QA debug screenshots & VRAM/WRAM memory dumps
+tests/
+
+# Exclude local homelab / personal deploy scripts
+tools/deploy_retro.sh
+
+# Python & OS clutter
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+Thumbs.db
+*.tmp
+*.log

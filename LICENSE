@@ -1,0 +1,64 @@
+Dual Licensing for Gdleen (SNES) English Fan Translation
+========================================================
+
+This repository uses two licenses to keep the engineering toolchain maximally
+reusable while protecting the fan translation from commercial exploitation
+(such as unauthorized reproduction cartridges):
+
+1. Build Tools & Engineering Scripts (`tools/`) — MIT License
+2. English Translation, Documentation & Patch (`script/`, `docs/`, `.bps` releases) — CC BY-NC-SA 4.0
+
+------------------------------------------------------------------------
+1. MIT License (applies to `tools/`)
+------------------------------------------------------------------------
+
+Copyright (c) 2026 Gdleen English Fan Translation Contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+------------------------------------------------------------------------
+2. Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
+   (applies to `script/`, `docs/`, `README.md`, and `.bps` patch releases)
+------------------------------------------------------------------------
+
+The English translation scripts, localization documentation, screenshots, and
+distributed `.bps` binary diff patches are licensed under the Creative Commons
+Attribution-NonCommercial-ShareAlike 4.0 International License (CC BY-NC-SA 4.0).
+
+You are free to:
+- Share — copy and redistribute the material in any medium or format
+- Adapt — remix, transform, and build upon the material
+
+Under the following terms:
+- Attribution — You must give appropriate credit, provide a link to the license,
+  and indicate if changes were made.
+- NonCommercial — You may not use the material for commercial purposes (including
+  selling pre-patched reproduction cartridges or paid downloads).
+- ShareAlike — If you remix, transform, or build upon the material, you must
+  distribute your contributions under the same license as the original.
+
+Full legal code: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
+
+------------------------------------------------------------------------
+Rights Holder Notice
+------------------------------------------------------------------------
+Gdleen (ガデュリン) is originally © 1991 SETA Corporation / Jorudan / Ramon Yuto.
+No copyrighted ROM files or original game assets are included in this repository.
+If you are a current legal rights holder and wish for this project to be removed,
+please contact the repository owner and it will be taken down promptly.

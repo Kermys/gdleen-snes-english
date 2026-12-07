@@ -1,0 +1,7 @@
+{
+  "B0E_14_000": "{NL}{GREEN}Ryu{WHITE} finally managed to{NL}{NL}crawl out of the escape{NL}{NL}pod.{NL}{NL}{WAIT}{NL}{GREEN}Ryu{WHITE}{NL}{NL}\"Whoa! Almost forgot my{NL}{NL}gear!\"{NL}{NL}{WAIT}{END}",
+  "B0E_14_001": "{NL}{GREEN}Ryu{WHITE} started rummaging{NL}{NL}through the wrecked pod.{NL}{NL}{NL}{NL}{WAIT}{END}",
+  "B0E_14_002": "{NL}{GREEN}Ryu{WHITE} searched the pod.{FF:FC}{NL}Inside, he found a{NL}{NL}{RED}Laser Gun{WHITE}, {RED}Space Suit{WHITE},{NL}{NL}and {RED}Helmet{WHITE}!{WAIT}{END}",
+  "B0E_14_003": "{NL}{GREEN}Ryu{WHITE} equipped the{NL}{NL}{RED}Laser Gun{WHITE}, {RED}Space Suit{WHITE},{NL}{NL}and {RED}Helmet{WHITE}.{NL}{NL}{WAIT}{END}",
+  "B0E_14_004": "{NL}{GREEN}Ryu{WHITE}{NL}{NL}\"That should hold me for{NL}{NL}now... I hope.\"{NL}{NL}{WAIT}{NL}{GREEN}Ryu{WHITE} stared back at the{NL}{NL}wrecked pod, lost in{NL}{NL}thought.{NL}{NL}{WAIT}{END}"
+}
