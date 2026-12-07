@@ -41,9 +41,13 @@ This project is **not a literal 1:1 machine translation**. Every line was locali
 
 ## Screenshots
 
-| Opening Pod Cutscene | Random Battle & `STAM` HUD | Equip & Item Menus |
+| Opening Cutscene (4bpp Graphics) | Pod Crash Cutscene | NPC Dialogue (Woodcutter Garuld) |
 |---|---|---|
-| ![Pod Cutscene](docs/screenshots/pod_cutscene.png) | ![Battle HUD](docs/screenshots/battle_hud.png) | ![Equip Menu](docs/screenshots/equip_menu.png) |
+| ![Opening Cutscene](docs/screenshots/intro_cutscene.png) | ![Pod Cutscene](docs/screenshots/pod_cutscene.png) | ![Woodcutter Garuld](docs/screenshots/woodcutter_garuld.png) |
+
+| Random Battle & `STAM` HUD | Equip & Item Menus |
+|---|---|
+| ![Battle HUD](docs/screenshots/battle_hud.png) | ![Equip Menu](docs/screenshots/equip_menu.png) |
 
 ---
 
