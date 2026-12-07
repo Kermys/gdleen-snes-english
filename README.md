@@ -21,6 +21,24 @@ A complete, uncensored English fan translation and open-source **zero-ASM** buil
 
 ---
 
+## Localization Philosophy & Character Voices
+
+This project is **not a literal 1:1 machine translation**. Every line was localized and edited against a dedicated [`docs/STYLE_GUIDE.md`](docs/STYLE_GUIDE.md) and [`docs/GLOSSARY.md`](docs/GLOSSARY.md) to capture *Gdleen*'s authentic late Bubble-Era Japanese sci-fi/fantasy tone (based on Ramon Yuto's 1989–1991 light novels and 1990 OVA):
+
+- **Uncensored 1991 Console RPG Tone:** Gritty, rhythmic, compact English inspired by classic fan localizations — zero 1990s Nintendo-of-America censorship. Mild profanity stays where the Japanese speaker swears (*"Damn it!"*, *"Bastard!"*), and religious/mythological terms remain intact (*Temple*, *God*, *Gavana*, *Priest*, *Soul*, *Death*).
+- **Zero Stiff AI-isms & Zero Modern Slang:** Wooden literalisms (*"Indeed"*, *"Moreover"*, *"It appears that..."*, *"Embark on a journey"*) and modern internet slang (*"bro"*, *"vibe"*, *"literally"*) are strictly banned. Natural English pacing replaces literal Japanese fillers.
+- **Distinct Character Voices:**
+  - **Ryu** *(Earth corporate spacefarer, late 20s):* Grounded, pragmatic, dryly sarcastic — talks like a regular guy dropped into an alien world, not a medieval knight.
+  - **Fana** *(Young Euradonian woman):* Warm, sincere, gentle yet brave, with clear emotional honesty.
+  - **Doran** *(Bavaris warrior):* Proud, honorable, clipped military cadence.
+  - **Tao Ho** *(Elderly master mage):* Gruff, eccentric, wise mentor with crisp old-fashioned phrasing.
+  - **Remita** *(Young girl):* Lively, affectionate, earnest.
+  - **Gavana** *(Deity / Ancient AI of Gdleen):* Calm, majestic, timeless, measured without purple prose.
+  - **Zuul** *(Main antagonist):* Cold, arrogant, cutting and terse.
+  - **Soldiers & Locals:** Blunt, impatient grunts vs. folksy, casual villagers and woodcutters (*"Part of me wants a look, part of me's scared stiff..."*).
+
+---
+
 ## Screenshots
 
 | Opening Pod Cutscene | Random Battle & `STAM` HUD | Equip & Item Menus |
