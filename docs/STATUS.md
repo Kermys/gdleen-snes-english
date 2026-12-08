@@ -5,7 +5,7 @@
 - **Final Release Artifacts:**
   - `build/gdleen_en_v1.0.bps` (compact CRC32-verified standard `.bps` patch, 1 MB → 2 MB LoROM)
   - `build/gdleen_en_v1.0.sfc` (ready-to-play 2 MB patched ROM, verified on `bsnes_mercury_accuracy`)
-  - `docs/ROMHACKING_README.md` (complete end-to-end technical & localization chronicle ready for ROMhacking.net)
+  - `docs/ROMHACKING_README.md` (complete end-to-end technical & localization documentation)
 
 ## Completed Checklist
 - [x] **Etappe 1–5:** Headless emulator (`emu_runner.py`), font/table discovery, UI/Menu/Battle strings, custom LZSS decompressor/compressor (100% WRAM match), full extraction (564 story dialogues + 507 table entries)

@@ -1,4 +1,4 @@
-# Gdleen (SNES) – English Fan Translation v1.0 (ROMhacking.net Release Chronicle)
+# Gdleen (SNES) – English Fan Translation v1.0 (Technical & Localization Documentation)
 
 > **Complete End-to-End Technical & Localization Documentation**  
 > *Game:* **Gdleen** (ガデュリン) — SETA, 1991 (Super Famicom; based on Ramon Yuto's 1989–1991 sci-fi/fantasy novels)  
