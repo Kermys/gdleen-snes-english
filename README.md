@@ -71,7 +71,7 @@ This project was developed using an **AI-assisted translation and reverse-engine
 
 If you encounter any typos, untranslated strings, or glitches during your playthrough, please open a **[GitHub Issue](../../issues)**!
 
-For deep technical details (LZSS format, VRAM/WRAM pointer tables, 2bpp/4bpp tile layouts), see [`docs/ROMHACKING_README.md`](docs/ROMHACKING_README.md).
+For deep technical details (LZSS format, VRAM/WRAM pointer tables, 2bpp/4bpp tile layouts), see [`docs/TECHNICAL_README.md`](docs/TECHNICAL_README.md).
 
 ---
 

@@ -5,11 +5,11 @@
 - **Final Release Artifacts:**
   - `build/gdleen_en_v1.0.bps` (compact CRC32-verified standard `.bps` patch, 1 MB → 2 MB LoROM)
   - `build/gdleen_en_v1.0.sfc` (ready-to-play 2 MB patched ROM, verified on `bsnes_mercury_accuracy`)
-  - `docs/ROMHACKING_README.md` (complete end-to-end technical & localization documentation)
+  - `docs/TECHNICAL_README.md` (complete end-to-end technical & localization documentation)
 
 ## Completed Checklist
 - [x] **Etappe 1–5:** Headless emulator (`emu_runner.py`), font/table discovery, UI/Menu/Battle strings, custom LZSS decompressor/compressor (100% WRAM match), full extraction (564 story dialogues + 507 table entries)
-- [x] **Etappe 6 — Schritt A:** `STYLE_GUIDE.md`, `ROMHACKING_README.md`, 8×8 2bpp lowercase font (`font_patch.py`), zero-ASM 2 MB LoROM expansion (`reinsert_story.py`), compact `TargetCopy` RLE BPS builder (`build_patch.py`), PoC verified
+- [x] **Etappe 6 — Schritt A:** `STYLE_GUIDE.md`, `TECHNICAL_README.md`, 8×8 2bpp lowercase font (`font_patch.py`), zero-ASM 2 MB LoROM expansion (`reinsert_story.py`), compact `TargetCopy` RLE BPS builder (`build_patch.py`), PoC verified
 - [x] **Etappe 6 — Schritt B + Hydrogen Literary Polish:**
   - [x] `script/tables_en.json`: All 507 entries translated & validated (`reinsert_tables.py`: 506 entries patched, 412 dakuten bytes cleared)
   - [x] `script/story_en.json`: All 564 dialogues (34 LZSS blocks) translated & Hydrogen-edited for authentic 1991 character voice & 1:1 JP fidelity (0 lint errors, 0 `{FF:XX}` mismatches, 0 AI cliches, 0 fidelity flags), packed into expanded Banks `$20`–`$21`
